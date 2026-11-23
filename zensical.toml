@@ -29,6 +29,11 @@ nav = [
     { "Per practicar" = ["equacions/practicar/index.md", { "Equacions de primer i segon grau" = "equacions/practicar/01_primer_segon_grau.md" }, { "Biquadrades i grau superior" = "equacions/practicar/02_biquadrades_grau_superior.md" }, { "Equacions racionals" = "equacions/practicar/03_racionals.md" }, { "Equacions irracionals" = "equacions/practicar/04_irracionals.md" }, { "Equacions exponencials" = "equacions/practicar/05_exponencials.md" }, { "Equacions logarítmiques" = "equacions/practicar/06_logaritmiques.md" }, { "Sistemes d'equacions" = "equacions/practicar/07_sistemes.md" }, { "Inequacions" = "equacions/practicar/08_inequacions.md" }, { "Problemes" = "equacions/practicar/09_problemes.md" }, { "Exercicis inspirats en les PAU" = "equacions/practicar/10_pau.md" }] },
     { "Laboratori" = [{ "Laboratori d'equacions" = "equacions/laboratori.md" }] },
   ] },
+  { "Trigonometria" = [
+    { "Introducció" = "trigonometria/index.md" },
+    { "Teoria" = [{ "Raons trigonomètriques d'un angle agut" = "trigonometria/01_raons_angle_agut.md" }, { "Raons d'un angle qualsevol" = "trigonometria/02_angle_qualsevol.md" }, { "Resolució de triangles rectangles" = "trigonometria/03_triangles_rectangles.md" }, { "Teoremes del sinus i del cosinus" = "trigonometria/04_triangles_qualssevol.md" }, { "Fórmules i equacions trigonomètriques" = "trigonometria/05_formules_equacions.md" }, { "Les funcions trigonomètriques" = "trigonometria/06_funcions.md" }, { "Nota històrica" = "trigonometria/07_nota_historica.md" }] },
+    { "Per practicar" = ["trigonometria/practicar/index.md", { "Raons d'un angle agut" = "trigonometria/practicar/01_raons_agut.md" }, { "Raons d'un angle qualsevol" = "trigonometria/practicar/02_angle_qualsevol.md" }, { "Triangles rectangles" = "trigonometria/practicar/03_triangles_rectangles.md" }, { "Triangles qualssevol" = "trigonometria/practicar/04_triangles_qualssevol.md" }, { "Fórmules trigonomètriques" = "trigonometria/practicar/05_formules.md" }, { "Equacions trigonomètriques" = "trigonometria/practicar/06_equacions.md" }, { "Funcions trigonomètriques" = "trigonometria/practicar/07_funcions.md" }, { "Problemes" = "trigonometria/practicar/08_problemes.md" }] },
+  ] },
   { "Geometria analítica" = [{ "Introducció" = "geometria/index.md" }, { "Vectors al pla" = "geometria/01_vectors.md" }, { "Sistema de referència i punts al pla" = "geometria/02_geometria_pla.md" }, { "Equacions de la recta" = "geometria/03_recta.md" }, { "Paral·lelisme i perpendicularitat" = "geometria/04_perpendicularitat i parallelisme.md" }, { "Posició relativa de dues rectes" = "geometria/05_posicio_rectes.md" }, { "Mètrica al pla" = "geometria/06_metrica_pla.md" }] },
   { "Anàlisi matemàtica" = [{ "Introducció" = "analisi/index.md" }, { "Funcions" = [{ "Concepte de funció. Domini i recorregut" = "analisi/01_concepte_funcio.md" }, { "Càlculs bàsics per trobar dominis" = "analisi/02_eines_calcul_dominis.md" }, { "Les funcions elementals" = "analisi/03_funcions_elementals.md" }, { "Transformacions de funcions" = "analisi/04_transformacio_funcions.md" }, { "Operacions amb funcions" = "analisi/05_operacions_funcions.md" }, { "Funcions en valor absolut" = "analisi/06_funcions_valor_absolut.md" }, { "Composició de funcions i funció inversa" = "analisi/07_composicio_inversa_funcions.md" }] }, { "Límits i continuïtat" = [{ "Concepte i càlcul de límits a infinit" = "analisi/08_limits_infinit.md" }, { "Concepte de límit en un punt" = "analisi/09_limits_punt.md" }, { "Continuïtat de funcions. Discontinuïtats" = "analisi/10_continuitat_discontinuitat.md" }, { "Càlcul de límits en un punt" = "analisi/11_calcul_limits_punt.md" }] }] },
 ]
@@ -42,6 +47,7 @@ extra_javascript = [
   "javascripts/laboratori.js",
   "javascripts/equacions-engine.js",
   "javascripts/equacions-lab.js",
+  "javascripts/trig-lab.js",
 ]
 
 extra_css = [
@@ -49,6 +55,7 @@ extra_css = [
   "stylesheets/extra.css",
   "stylesheets/laboratori.css",
   "stylesheets/equacions-lab.css",
+  "stylesheets/trig-lab.css",
 ]
 
 [project.theme]

@@ -1,0 +1,522 @@
+/* Trigonometria: figures i laboratoris (javascripts/trig-lab.js) */
+
+.trig-box {
+  --tg-sin: #1e6fd9;
+  --tg-cos: #2e9d5b;
+  --tg-tan: #e07b00;
+  --tg-ang: #c2185b;
+  --tg-fg: var(--md-default-fg-color);
+  margin: 0.8rem 0 1.2rem;
+}
+
+[data-md-color-scheme="slate"] .trig-box {
+  --tg-sin: #6aa8ff;
+  --tg-cos: #5ccf8b;
+  --tg-tan: #ffab40;
+  --tg-ang: #f06292;
+}
+
+.trig-svg {
+  display: block;
+  height: auto;
+  margin: 0 auto;
+  max-width: 100%;
+  overflow: visible;
+  touch-action: pan-y;
+  user-select: none;
+  width: 100%;
+}
+
+.trig-svg.is-clipped {
+  overflow: hidden;
+}
+
+.trig-svg.is-drag {
+  cursor: grab;
+}
+
+.trig-figbox {
+  margin: 0 auto;
+}
+
+/* elements */
+.trig-box .tg-axis {
+  stroke: var(--md-default-fg-color--light);
+  stroke-width: 1.3;
+}
+
+.trig-box .tg-grid {
+  stroke: var(--md-default-fg-color--lightest);
+  stroke-width: 1;
+}
+
+.trig-box .tg-asym {
+  stroke: var(--md-default-fg-color--lighter);
+  stroke-dasharray: 5 4;
+  stroke-width: 1.2;
+}
+
+.trig-box .tg-circ {
+  fill: none;
+  stroke: var(--md-default-fg-color--light);
+  stroke-width: 1.5;
+}
+
+.trig-box .tg-tri {
+  fill: color-mix(in srgb, var(--tg-sin) 9%, transparent);
+  stroke: var(--tg-fg);
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.trig-box .tg-tri-0 {
+  fill: color-mix(in srgb, var(--tg-cos) 14%, transparent);
+}
+
+.trig-box .tg-tri-1 {
+  fill: color-mix(in srgb, var(--tg-tan) 12%, transparent);
+}
+
+.trig-box .tg-tri-2 {
+  fill: color-mix(in srgb, var(--tg-sin) 10%, transparent);
+}
+
+.trig-box .tg-faint {
+  opacity: 0.35;
+}
+
+.trig-box .tg-faint-t {
+  opacity: 0.6;
+}
+
+.trig-box .tg-ghost {
+  fill: color-mix(in srgb, var(--tg-fg) 8%, transparent);
+  stroke: var(--md-default-fg-color--lighter);
+  stroke-dasharray: 4 3;
+}
+
+.trig-box .tg-ghostdot {
+  fill: var(--md-default-fg-color--lighter);
+}
+
+.trig-box .tg-mount {
+  fill: color-mix(in srgb, var(--tg-tan) 25%, transparent);
+  stroke: color-mix(in srgb, var(--tg-tan) 70%, var(--tg-fg));
+  stroke-width: 1.2;
+}
+
+.trig-box .tg-main {
+  stroke: var(--tg-fg);
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+
+.trig-box .tg-thin {
+  fill: none;
+  stroke: var(--md-default-fg-color--light);
+  stroke-width: 1.2;
+}
+
+.trig-box .tg-dash {
+  stroke-dasharray: 5 4;
+}
+
+.trig-box .tg-thick {
+  stroke-linecap: round;
+  stroke-width: 3.5;
+}
+
+.trig-box .tg-sin {
+  fill: none;
+  stroke: var(--tg-sin);
+}
+
+.trig-box .tg-cos {
+  fill: none;
+  stroke: var(--tg-cos);
+}
+
+.trig-box .tg-tan {
+  fill: none;
+  stroke: var(--tg-tan);
+}
+
+.trig-box .tg-sym {
+  stroke: var(--tg-ang);
+  stroke-dasharray: 2 4;
+  stroke-width: 1.4;
+}
+
+.trig-box .tg-kline {
+  stroke: var(--tg-ang);
+  stroke-dasharray: 7 4;
+  stroke-width: 2;
+}
+
+.trig-box .tg-curve {
+  fill: none;
+  stroke-linejoin: round;
+  stroke-width: 2.6;
+}
+
+.trig-box .tg-curve.tg-c-sin {
+  stroke: var(--tg-sin);
+}
+
+.trig-box .tg-curve.tg-c-cos {
+  stroke: var(--tg-cos);
+}
+
+.trig-box .tg-curve.tg-c-tan {
+  stroke: var(--tg-tan);
+}
+
+.trig-box .tg-curve.tg-faint {
+  stroke: var(--md-default-fg-color--lighter);
+  opacity: 1;
+}
+
+.trig-box .tg-ah {
+  fill: var(--tg-ang);
+  stroke: none;
+}
+
+.trig-box .tg-ah.tg-neg {
+  fill: var(--md-default-fg-color--light);
+}
+
+.trig-box .tg-neg {
+  stroke-dasharray: 5 4;
+}
+
+.trig-box .tg-thick2 {
+  stroke-width: 2.6;
+}
+
+.trig-box .tg-ang {
+  fill: none;
+  stroke: var(--tg-ang);
+  stroke-width: 1.6;
+}
+
+.trig-box .tg-angfill {
+  fill: color-mix(in srgb, var(--tg-ang) 16%, transparent);
+  stroke: none;
+}
+
+.trig-box .tg-dot {
+  fill: var(--tg-fg);
+  stroke: var(--md-default-bg-color);
+  stroke-width: 1.5;
+}
+
+.trig-box .tg-dot.tg-c-sin {
+  fill: var(--tg-sin);
+}
+
+.trig-box .tg-dot.tg-c-cos {
+  fill: var(--tg-cos);
+}
+
+.trig-box .tg-dot.tg-c-tan {
+  fill: var(--tg-tan);
+}
+
+.trig-box .tg-dot.tg-c-ang {
+  fill: var(--tg-ang);
+}
+
+.trig-box .tg-dot.tg-discard {
+  fill: var(--md-default-bg-color);
+  stroke: var(--md-default-fg-color--light);
+  stroke-width: 1.8;
+}
+
+.trig-box .tg-dot.tg-handle {
+  cursor: grab;
+  fill: var(--tg-ang);
+  stroke-width: 2.5;
+}
+
+.trig-box .tg-t {
+  fill: var(--tg-fg);
+  font-family: "Latin Modern Roman", "Times New Roman", serif;
+  font-size: 15px;
+  font-style: italic;
+  paint-order: stroke;
+  stroke: var(--md-default-bg-color);
+  stroke-linejoin: round;
+  stroke-width: 3.5px;
+}
+
+.trig-box .tg-t.tg-up {
+  font-family: var(--md-text-font-family, sans-serif);
+  font-size: 13px;
+  font-style: normal;
+}
+
+.trig-box .tg-t.tg-onbg {
+  stroke-width: 9px;
+}
+
+.trig-box .tg-t.tg-sol {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.trig-box .tg-t.tg-c-sin {
+  fill: var(--tg-sin);
+}
+
+.trig-box .tg-t.tg-c-cos {
+  fill: var(--tg-cos);
+}
+
+.trig-box .tg-t.tg-c-tan {
+  fill: var(--tg-tan);
+}
+
+.trig-box .tg-t.tg-c-ang {
+  fill: var(--tg-ang);
+}
+
+.trig-box .tg-tick {
+  fill: var(--md-default-fg-color--light);
+  font-family: var(--md-text-font-family, sans-serif);
+  font-size: 12px;
+  font-style: normal;
+}
+
+.trig-box .tg-quad {
+  fill: var(--md-default-fg-color--lighter);
+  font-family: var(--md-text-font-family, sans-serif);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+}
+
+/* cobertes dels quadrants (descoberta) */
+.trig-box .tg-cover rect {
+  fill: var(--md-default-bg-color);
+  opacity: 0.92;
+  stroke: var(--md-default-fg-color--lightest);
+  stroke-dasharray: 4 4;
+}
+
+.trig-box .tg-cover text {
+  fill: var(--md-default-fg-color--lighter);
+  font-family: var(--md-text-font-family, sans-serif);
+  font-size: 46px;
+  font-weight: 700;
+}
+
+.trig-box .tg-cover {
+  pointer-events: none;
+  transition: opacity 0.6s ease;
+}
+
+.trig-box .tg-cover.is-open {
+  opacity: 0;
+}
+
+.trig-msg {
+  border-radius: 0.2rem;
+  margin: 0.5rem auto 0.2rem;
+  max-width: 34rem;
+  padding: 0.35rem 0.7rem;
+  text-align: left;
+}
+
+.trig-msg.is-new {
+  animation: trig-flash 1.2s ease;
+}
+
+.trig-msg.is-done {
+  background: color-mix(in srgb, var(--tg-cos) 14%, transparent);
+}
+
+.trig-hint {
+  color: var(--md-default-fg-color--light);
+  font-size: 0.75rem;
+}
+
+@keyframes trig-flash {
+  from {
+    background: color-mix(in srgb, var(--tg-ang) 25%, transparent);
+  }
+  to {
+    background: transparent;
+  }
+}
+
+/* controls i lectures */
+.trig-ctls {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  justify-content: center;
+  margin: 0.4rem 0;
+}
+
+.trig-segs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.8rem;
+  justify-content: center;
+  width: 100%;
+}
+
+.trig-segs .eq-seg {
+  margin: 0;
+}
+
+.trig-ctl {
+  align-items: center;
+  display: flex;
+  flex: 1 1 18rem;
+  gap: 0.6rem;
+  max-width: 30rem;
+}
+
+.trig-ctl__l {
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.trig-ctl input[type="range"] {
+  accent-color: var(--tg-ang);
+  flex: 1 1 auto;
+  min-width: 6rem;
+}
+
+.trig-ctl__v {
+  min-width: 4.5rem;
+}
+
+.trig-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  justify-content: center;
+}
+
+.trig-btn {
+  background: transparent;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 1rem;
+  color: var(--md-default-fg-color);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.72rem;
+  padding: 0.1rem 0.55rem;
+}
+
+.trig-btn:hover,
+.trig-btn:focus-visible {
+  border-color: var(--tg-ang);
+  color: var(--tg-ang);
+}
+
+.trig-read {
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.trig-read p {
+  margin: 0.3rem 0;
+}
+
+.trig-read__h {
+  font-size: 0.9rem;
+}
+
+.trig-vals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.4rem;
+  justify-content: center;
+}
+
+.trig-coords {
+  font-size: 0.95rem;
+}
+
+.trig-coords .tg-c-cos {
+  color: var(--tg-cos);
+}
+
+.trig-coords .tg-c-sin {
+  color: var(--tg-sin);
+}
+
+.trig-vals .tg-c-sin {
+  color: var(--tg-sin);
+}
+
+.trig-vals .tg-c-cos {
+  color: var(--tg-cos);
+}
+
+.trig-vals .tg-c-tan {
+  color: var(--tg-tan);
+}
+
+.trig-tab {
+  font-size: 0.75rem;
+}
+
+.md-typeset .trig-tab th,
+.md-typeset .trig-tab td {
+  padding: 0.3em 0.7em;
+  text-align: center;
+}
+
+.trig-read .md-typeset__table {
+  display: block;
+  text-align: center;
+}
+
+.trig-sw {
+  border-radius: 50%;
+  display: inline-block;
+  height: 0.7rem;
+  width: 0.7rem;
+}
+
+.trig-sw.tg-c-sin {
+  background: var(--tg-sin);
+}
+
+.trig-sw.tg-c-cos {
+  background: var(--tg-cos);
+}
+
+.trig-sw.tg-c-tan {
+  background: var(--tg-tan);
+}
+
+@media (max-width: 30em) {
+  .trig-fig[data-fig="goniometrica"] .tg-t.tg-up {
+    font-size: 19px;
+  }
+
+  .trig-tab {
+    font-size: 0.6rem;
+  }
+
+  .md-typeset .trig-tab th,
+  .md-typeset .trig-tab td {
+    padding: 0.3em 0.35em;
+  }
+
+  .trig-box .tg-t {
+    font-size: 17px;
+  }
+}
+
+@media print {
+  .trig-ctls {
+    display: none;
+  }
+}
