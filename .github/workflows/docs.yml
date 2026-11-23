@@ -4,15 +4,17 @@ on:
     branches:
       - master
       - main
+  workflow_dispatch:
 permissions:
   contents: read
   pages: write
   id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  # 1) Construeix el lloc i el puja com a artefacte
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/configure-pages@v6
@@ -25,5 +27,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
+  # 2) Publica l'artefacte en una feina separada: quan comença, l'artefacte
+  #    ja està registrat i deploy-pages el troba
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - uses: actions/deploy-pages@v5
         id: deployment
