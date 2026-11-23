@@ -1,0 +1,250 @@
+/* Laboratori de sistemes (javascripts/sistemes-lab.js). Fa servir també
+   les classes .lab-* de laboratori.css. */
+
+.sys-input {
+  align-items: stretch;
+  flex-wrap: nowrap;
+}
+
+.sys-brace {
+  align-items: center;
+  color: var(--md-default-fg-color--light);
+  display: flex;
+  font-size: 3.4rem;
+  font-weight: 200;
+  line-height: 1;
+  margin-top: -0.3rem;
+}
+
+.sys-input__col {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-width: 0;
+}
+
+.sys-input__col input {
+  flex: 0 0 auto;
+  min-width: 0;
+  width: 100%;
+}
+
+.sys-system {
+  overflow-x: auto;
+  position: relative;
+}
+
+.sys-sols {
+  margin: 0.2rem 0 0.4rem;
+}
+
+/* gràfica */
+.sys-plot,
+.sys-demo-box {
+  margin: 0.4rem 0 0.6rem;
+}
+
+.sys-demo-box {
+  margin: 1rem 0;
+}
+
+.sys-svg {
+  display: block;
+  height: auto;
+  max-width: 100%;
+  touch-action: pan-y;
+  user-select: none;
+  width: 100%;
+}
+
+.sys-plot .sys-svg {
+  cursor: grab;
+}
+
+.sys-svg.is-drag {
+  cursor: grabbing;
+}
+
+.sys-frame {
+  fill: none;
+  stroke: var(--md-default-fg-color--lighter);
+}
+
+.sys-grid line {
+  stroke: var(--md-default-fg-color--lightest);
+  stroke-width: 1;
+}
+
+.sys-axes line {
+  stroke: var(--md-default-fg-color--light);
+  stroke-width: 1.5;
+}
+
+.sys-ticks text {
+  fill: var(--md-default-fg-color--light);
+  font-size: 11px;
+}
+
+.sys-curve {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.6;
+}
+
+.sys-curve.is-1 {
+  stroke: var(--md-typeset-a-color, #3f51b5);
+}
+
+.sys-curve.is-2 {
+  stroke: #2e9d5b;
+}
+
+[data-md-color-scheme="slate"] .sys-curve.is-2 {
+  stroke: #5ccf8b;
+}
+
+.sys-pts circle {
+  fill: #d81b60;
+  stroke: var(--md-default-bg-color);
+  stroke-width: 2;
+}
+
+[data-md-color-scheme="slate"] .sys-pts circle {
+  fill: #f06292;
+}
+
+.sys-pts text {
+  fill: var(--md-default-fg-color);
+  font-size: 13px;
+  font-weight: 600;
+  paint-order: stroke;
+  stroke: var(--md-default-bg-color);
+  stroke-linejoin: round;
+  stroke-width: 3.5px;
+}
+
+/* llegenda */
+.sys-legend {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+  gap: 0.3rem 1.4rem;
+  margin: 0.3rem 0;
+}
+
+.sys-legend__i {
+  align-items: center;
+  display: inline-flex;
+  gap: 0.45rem;
+}
+
+.sys-sw {
+  border-radius: 0.1rem;
+  display: inline-block;
+  height: 0.22rem;
+  width: 1.4rem;
+}
+
+.sys-sw.is-1 {
+  background: var(--md-typeset-a-color, #3f51b5);
+}
+
+.sys-sw.is-2 {
+  background: #2e9d5b;
+}
+
+[data-md-color-scheme="slate"] .sys-sw.is-2 {
+  background: #5ccf8b;
+}
+
+.sys-sw.is-pt {
+  background: #d81b60;
+  border-radius: 50%;
+  height: 0.7rem;
+  width: 0.7rem;
+}
+
+[data-md-color-scheme="slate"] .sys-sw.is-pt {
+  background: #f06292;
+}
+
+/* eines de la gràfica */
+.sys-tools {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.sys-tools__hint {
+  color: var(--md-default-fg-color--light);
+  font-size: 0.72rem;
+  margin-left: 0.4rem;
+}
+
+/* comprovació */
+.sys-check {
+  background: var(--md-code-bg-color);
+  border-radius: 0.2rem;
+  margin: 0.6rem 0;
+  padding: 0.3rem 0.9rem 0.5rem;
+}
+
+.sys-check__h {
+  margin: 0.3rem 0;
+}
+
+.sys-check__row {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1rem;
+  justify-content: space-between;
+  padding: 0.25rem 0;
+}
+
+.sys-check__row + .sys-check__row {
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.sys-check__eq {
+  max-width: 100%;
+  overflow-x: auto;
+  position: relative;
+}
+
+.sys-ok {
+  color: #2e7d32;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+[data-md-color-scheme="slate"] .sys-ok {
+  color: #81c784;
+}
+
+.sys-ok.is-bad {
+  color: #c62828;
+}
+
+@media screen and (max-width: 30em) {
+  .sys-brace {
+    font-size: 2.8rem;
+  }
+
+  .sys-tools__hint {
+    display: none;
+  }
+
+  .sys-pts text {
+    font-size: 17px;
+  }
+
+  .sys-ticks text {
+    font-size: 15px;
+  }
+}

@@ -28,5 +28,6 @@ El mètode de resolució canvia segons el tipus d'equació, però la idea de fon
 ## Eines interactives
 
 - [Laboratori d'equacions](laboratori.md) — escrius una equació i en veus la interpretació gràfica (on es tallen els dos membres) i la resolució pas a pas.
+- [Laboratori de sistemes](laboratori_sistemes.md) — escrius un sistema de dues equacions amb dues incògnites i en veus les dues corbes: les solucions són els punts on es tallen.
 
 </div>
