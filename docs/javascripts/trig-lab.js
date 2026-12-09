@@ -532,6 +532,111 @@
     });
   };
 
+  /* ---------- figures dels problemes de triangles qualssevol ---------- */
+
+  /* Parcel·la triangular amb el camí perpendicular (solució) */
+  FIGS["parcela"] = function (node) {
+    var c = new Canvas(node, { x0: -1.1, x1: 9.1, y0: -1.0, y1: 6.8, w: 320, maxw: 320, label: "Parcel·la triangular amb un camí perpendicular" });
+    var A = [0, 0], B = [8, 0], C = [6.5 * Math.cos(72 * DEG), 6.5 * Math.sin(72 * DEG)], H = [C[0], 0];
+    c.poly([A, B, C], "tg-tri");
+    c.line(A[0], 0, H[0], 0, "tg-cos tg-thick");
+    c.line(C[0], C[1], H[0], H[1], "tg-sin tg-thick tg-dash");
+    c.right(H, B, C, 0.3);
+    c.angle(A, B, C, 0.8, "72°", "tg-c-ang", 1.45);
+    c.side(A, C, "65 m", 0.75);
+    c.side(B, C, "a", -0.35);
+    c.text(5.0, 0, "80 m", "tg-lab", "middle", 0, 16);
+    c.text(H[0] / 2, 0, "x", "tg-lab tg-c-cos", "middle", 0, 16);
+    c.text(C[0] + 0.25, C[1] / 2, "h", "tg-lab tg-c-sin", "start");
+    c.text(A[0], A[1], "A", "tg-lab", "end", -6, 8);
+    c.text(B[0], B[1], "B", "tg-lab", "start", 6, 8);
+    c.text(C[0], C[1], "C", "tg-lab", "middle", 0, -13);
+    c.text(H[0], H[1], "H", "tg-lab", "middle", 0, 30);
+  };
+
+  /* Secció d'una teulada a dues aigües */
+  FIGS["teulada"] = function (node) {
+    var c = new Canvas(node, { x0: -1.0, x1: 13.0, y0: -1.9, y1: 4.4, w: 440, maxw: 440, label: "Secció d'una teulada a dues aigües" });
+    var ca = (36 + 144 - 64) / 144, A = [0, 0], B = [12, 0], C = [6 * ca, 6 * Math.sqrt(1 - ca * ca)], H = [C[0], 0];
+    c.line(A[0], 0, A[0], -1.5, "tg-thin");
+    c.line(B[0], 0, B[0], -1.5, "tg-thin");
+    c.line(-0.8, -1.5, 12.8, -1.5, "tg-axis");
+    c.poly([A, B, C], "tg-tri");
+    c.line(A[0], A[1], C[0], C[1], "tg-main");
+    c.line(C[0], C[1], B[0], B[1], "tg-main");
+    c.line(C[0], C[1], H[0], H[1], "tg-sin tg-dash");
+    c.right(H, B, C, 0.3);
+    c.text(C[0] + 0.2, C[1] / 2, "h", "tg-lab tg-c-sin", "start");
+    c.angle(A, B, C, 1.3, "α", "tg-c-ang");
+    c.angle(B, C, A, 1.6, "β", "tg-c-ang");
+    c.side(A, C, "6 m", 0.6);
+    c.side(C, B, "8 m", 0.6);
+    c.text(9, 0, "12 m", "tg-lab", "middle", 0, 16);
+    c.text(A[0], A[1], "A", "tg-lab", "end", -6, -6);
+    c.text(B[0], B[1], "B", "tg-lab", "start", 6, -6);
+    c.text(C[0], C[1], "C", "tg-lab", "middle", 0, -13);
+  };
+
+  /* Angle de tir: jugador desplaçat per fora del pal (solució) */
+  FIGS["porteria"] = function (node) {
+    var s = 0.25, ca = (400 + 7.32 * 7.32 - 576) / (2 * 20 * 7.32), sa = Math.sqrt(1 - ca * ca);
+    var B = [0, 0], A = [7.32 * s, 0], P = [A[0] - 20 * ca * s, 20 * sa * s], H = [P[0], 0];
+    var c = new Canvas(node, { x0: -2.0, x1: 5.2, y0: -0.95, y1: 5.1, w: 370, maxw: 370, label: "Angle de tir des d'un punt desplaçat" });
+    c.line(-1.9, 0, 4.9, 0, "tg-axis");
+    c.text(-1.9, 0, "línia de gol", "tg-lab", "start", 0, -12);
+    c.poly([P, A, B], "tg-tri");
+    c.line(A[0], 0, H[0], 0, "tg-cos tg-thick");
+    c.line(P[0], P[1], H[0], H[1], "tg-sin tg-thick tg-dash");
+    c.line(B[0], 0, A[0], 0, "tg-main");
+    c.right(H, A, P, 0.22);
+    c.angle(P, B, A, 1.5, null, "tg-c-ang");
+    c.text(3.55, 4.25, "16,09°", "tg-lab tg-c-ang", "end");
+    c.angle(A, P, B, 0.32, "114,71°", "tg-c-ang", 0.75);
+    c.angle(A, H, P, 0.45, "65,29°", "tg-c-ang", 0.95);
+    c.side(B, P, "24 m", 0.32);
+    c.side(A, P, "20 m", -0.35);
+    c.text(A[0] / 2, 0, "7,32 m", "tg-lab", "middle", 0, 16);
+    c.text((A[0] + H[0]) / 2, 0, "x", "tg-lab tg-c-cos", "middle", 0, 16);
+    c.text(P[0] + 0.15, P[1] / 2, "d", "tg-lab tg-c-sin", "start");
+    c.dot(B[0], B[1]);
+    c.dot(A[0], A[1]);
+    c.dot(P[0], P[1]);
+    c.text(B[0], B[1], "B", "tg-lab", "middle", 0, 30);
+    c.text(A[0], A[1], "A", "tg-lab", "middle", 0, 30);
+    c.text(P[0], P[1], "P", "tg-lab", "start", 8, -6);
+    c.text(H[0], H[1], "H", "tg-lab", "middle", 0, 30);
+  };
+
+  /* Pal vertical en un pendent i la seva ombra; data-sol="1" mostra els angles del triangle */
+  FIGS["pal-pendent"] = function (node) {
+    var sol = node.getAttribute("data-sol") === "1";
+    var S = [0, 0], B = [6 * Math.cos(12 * DEG), 6 * Math.sin(12 * DEG)], T = [B[0], B[1] + 6 * Math.sin(38 * DEG) / Math.sin(40 * DEG)];
+    var R = [S[0] + 1.2 * T[0], S[1] + 1.2 * T[1]];
+    var c = new Canvas(node, { x0: -1.6, x1: 8.8, y0: -1.0, y1: 8.6, w: 340, maxw: 340, label: "Pal vertical en un pendent i la seva ombra" });
+    c.line(-1.4, -1.4 * Math.tan(12 * DEG), 8.6, 8.6 * Math.tan(12 * DEG), "tg-axis");
+    c.line(S[0], S[1], R[0], R[1], "tg-thin tg-dash");
+    c.text(R[0], R[1], "raig de sol", "tg-lab", "end", -8, 2);
+    if (sol) {
+      c.poly([S, B, T], "tg-tri");
+      c.line(B[0] - 2.2, B[1], B[0] + 1.2, B[1], "tg-thin tg-dash");
+      c.angle(B, [B[0] - 2, B[1]], S, 1.6, "12°", "tg-c-ang", 2.25);
+      c.angle(S, B, T, 1.4, "38°", "tg-c-ang", 2.0);
+      c.angle(B, T, S, 0.6, "102°", "tg-c-ang", 1.05);
+      c.angle(T, S, B, 0.9, "40°", "tg-c-ang", 1.45);
+    } else {
+      c.line(S[0], S[1], 2.8, 0, "tg-thin tg-dash");
+      c.angle(S, [3, 0], B, 2.4, "12°", "tg-c-ang", 3.05);
+      c.angle(S, [3, 0], T, 1.2, "50°", "tg-c-ang", 1.75);
+    }
+    c.line(S[0], S[1], B[0], B[1], "tg-cos tg-thick");
+    c.line(B[0], B[1], T[0], T[1], "tg-sin tg-thick");
+    c.side(S, B, "6 m", sol ? -0.42 : 0.42);
+    c.text(B[0] + 0.2, (B[1] + T[1]) / 2, "h", "tg-lab tg-c-sin", "start");
+    c.text(S[0], S[1], "S", "tg-lab", "end", -6, 6);
+    c.text(B[0], B[1], "B", "tg-lab", "start", 7, 10);
+    c.text(T[0], T[1], "T", "tg-lab", "start", 7, -4);
+  };
+
   function mountFigs() {
     var nodes = document.querySelectorAll(".trig-fig");
     for (var i = 0; i < nodes.length; i++) {

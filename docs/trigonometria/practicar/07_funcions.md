@@ -1,10 +1,10 @@
 # Funcions trigonomètriques
 
-Exercicis 51–56. Intenta resoldre cada exercici abans de desplegar-ne la solució pas a pas.
+Exercicis 55–60. Intenta resoldre cada exercici abans de desplegar-ne la solució pas a pas.
 
 > En aquest bloc els angles són en **radians**. Recorda canviar el mode de la calculadora.
 
-### Exercici 51
+### Exercici 55
 
 Cert o fals? Justifica la resposta.
 
@@ -29,7 +29,7 @@ Cert o fals? Justifica la resposta.
 
     **f)** **Fals.** El recorregut del cosinus és $[-1,1]$: l'equació no té cap solució.
 
-### Exercici 52
+### Exercici 56
 
 Calcula el valor exacte de les expressions següents, sense calculadora:
 
@@ -58,7 +58,7 @@ Calcula el valor exacte de les expressions següents, sense calculadora:
 
     **d)** $\sqrt3\cdot\dfrac{\sqrt3}{2}+\dfrac12-\sqrt2\cdot\dfrac{\sqrt2}{2}-2\sqrt3\cdot\dfrac{\sqrt3}{2}=\dfrac32+\dfrac12-1-3=-2$
 
-### Exercici 53
+### Exercici 57
 
 Recorda que, si l'angle es mesura en radians, la longitud d'un arc és $\ell=r\cdot\alpha$.
 
@@ -71,7 +71,7 @@ Recorda que, si l'angle es mesura en radians, la longitud d'un arc és $\ell=r\c
 
     **b)** $r=\dfrac{\ell}{\alpha}=\dfrac{12}{2{,}5}=4{,}8$ cm.
 
-### Exercici 54
+### Exercici 58
 
 Relaciona cada funció amb la seva gràfica, i indica'n l'amplitud i el període:
 
@@ -117,7 +117,7 @@ Gràfica IV
     | **c)** $y=2\cos x$ | $2$ | $2$ | $2\pi$ | II |
     | **d)** $y=\sin2x$ | $0$ | $1$ | $\dfrac{2\pi}{2}=\pi$ | I |
 
-### Exercici 55
+### Exercici 59
 
 Calcula, en radians i sense calculadora:
 
@@ -143,7 +143,7 @@ Calcula, en radians i sense calculadora:
 
     **f)** Primer $\sin\dfrac{3\pi}{4}=\dfrac{\sqrt2}{2}$, i després $\arcsin\dfrac{\sqrt2}{2}=\dfrac{\pi}{4}$. No dona $\dfrac{3\pi}{4}$, perquè aquest angle no és entre $-\dfrac{\pi}{2}$ i $\dfrac{\pi}{2}$.
 
-### Exercici 56
+### Exercici 60
 
 Resol a l'interval $[0,2\pi)$, donant les solucions en radians:
 

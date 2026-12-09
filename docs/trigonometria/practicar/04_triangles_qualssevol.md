@@ -1,6 +1,6 @@
 # Triangles qualssevol
 
-Exercicis 26–33. Intenta resoldre cada exercici abans de desplegar-ne la solució pas a pas.
+Exercicis 26–37. Intenta resoldre cada exercici abans de desplegar-ne la solució pas a pas.
 
 > En tots els triangles $ABC$, el costat $a$ és l'oposat a l'angle $\alpha$, $b$ a $\beta$ i $c$ a $\gamma$.
 
@@ -295,3 +295,155 @@ Resol aquestes dues qüestions:
     L'altre angle és $180^\circ-60^\circ-30^\circ=90^\circ$.
 
     **Resposta:** els altres angles són $30^\circ$ i $90^\circ$: el triangle és rectangle (és la meitat d'un triangle equilàter).
+
+### Exercici 34
+
+Una parcel·la té forma de triangle $ABC$. Dos dels costats fan $\overline{AB}=80$ m i $\overline{AC}=65$ m, i formen un angle de $72^\circ$. Fes-ne un dibuix i respon:
+
+- **a)** Quants metres de tanca calen per envoltar-la?
+- **b)** Quina àrea té?
+- **c)** Volem obrir un camí recte des de $C$ fins a la tanca $AB$, perpendicular a aquesta tanca. Quina longitud tindrà el camí? A quina distància del vèrtex $A$ arribarà?
+
+??? note "Mostra la solució"
+
+    <div class="trig-fig" data-fig="parcela" markdown="1"></div>
+
+    **a)** Ens falta el costat $a=\overline{BC}$, oposat a l'angle de $72^\circ$. Pel teorema del cosinus:
+
+    $$
+    \begin{gathered}
+    a^2=80^2+65^2-2\cdot80\cdot65\cdot\cos72^\circ\approx7411{,}2\\[5pt]
+    \Longrightarrow\ a\approx86{,}09\ \text{m}.
+    \end{gathered}
+    $$
+
+    Calen $80+65+86{,}09\approx231{,}09$ m de tanca.
+
+    **b)** Coneixem dos costats i l'angle que formen:
+
+    $$\text{Àrea}=\frac12\cdot80\cdot65\cdot\sin72^\circ\approx2472{,}75\ \text{m}^2.$$
+
+    **c)** El camí és l'altura $h=\overline{CH}$. En el triangle rectangle $AHC$, la hipotenusa és $\overline{AC}=65$ m:
+
+    $$
+    \begin{gathered}
+    h=65\sin72^\circ\approx61{,}82\ \text{m},\\[6pt]
+    x=\overline{AH}=65\cos72^\circ\approx20{,}09\ \text{m}.
+    \end{gathered}
+    $$
+
+    El camí fa $61{,}82$ m i arriba a la tanca a $20{,}09$ m d'$A$. Comprovació: $\tfrac12\cdot80\cdot61{,}82\approx2472{,}8\ \text{m}^2$, la mateixa àrea que a l'apartat **b)**.
+
+### Exercici 35
+
+La figura mostra la secció d'una teulada a dues aigües. Els cabirons fan $6$ m i $8$ m, i la base, $12$ m.
+
+<div class="trig-fig" data-fig="teulada" markdown="1"></div>
+
+- **a)** Quin angle forma cada vessant amb l'horitzontal?
+- **b)** A quina altura $h$ és el carener $C$ respecte de la base?
+- **c)** Quina superfície té el frontal triangular?
+
+??? note "Mostra la solució"
+
+    **a)** Coneixem els tres costats: fem servir el teorema del cosinus per a cada angle.
+
+    $$
+    \begin{gathered}
+    \cos\alpha=\frac{6^2+12^2-8^2}{2\cdot6\cdot12}=\frac{116}{144}\approx0{,}8056\\[5pt]
+    \Longrightarrow\ \alpha\approx36{,}34^\circ
+    \end{gathered}
+    $$
+
+    $$
+    \begin{gathered}
+    \cos\beta=\frac{8^2+12^2-6^2}{2\cdot8\cdot12}=\frac{172}{192}\approx0{,}8958\\[5pt]
+    \Longrightarrow\ \beta\approx26{,}38^\circ
+    \end{gathered}
+    $$
+
+    El vessant curt forma $36{,}34^\circ$ amb l'horitzontal i el llarg, $26{,}38^\circ$. L'angle del carener és $180^\circ-36{,}34^\circ-26{,}38^\circ=117{,}28^\circ$.
+
+    **b)** L'altura és el catet oposat a $\alpha$ en el triangle rectangle de l'esquerra:
+
+    $$h=6\sin36{,}34^\circ\approx3{,}56\ \text{m}.$$
+
+    Comprovació amb el triangle de la dreta: $8\sin26{,}38^\circ\approx3{,}56$ m.
+
+    **c)** $\text{Àrea}=\dfrac{12\cdot3{,}56}{2}\approx21{,}33\ \text{m}^2.$
+
+### Exercici 36
+
+Un jugador de futbol és a $20$ m d'un pal de la porteria i a $24$ m de l'altre. La porteria fa $7{,}32$ m d'amplada. Fes-ne un dibuix i respon:
+
+- **a)** Sota quin angle veu el jugador la porteria (angle de tir)?
+- **b)** A quina distància és de la línia de gol?
+- **c)** És situat davant de la porteria o desplaçat cap a un costat? Quant?
+
+??? note "Mostra la solució"
+
+    Anomenem $P$ el jugador, $A$ el pal més proper ($\overline{PA}=20$ m) i $B$ el més llunyà ($\overline{PB}=24$ m).
+
+    **a)** Coneixem els tres costats del triangle $PAB$. Pel teorema del cosinus:
+
+    $$
+    \begin{gathered}
+    \cos\widehat{P}=\frac{20^2+24^2-7{,}32^2}{2\cdot20\cdot24}\approx\frac{922{,}42}{960}\approx0{,}9609\\[5pt]
+    \Longrightarrow\ \widehat{P}\approx16{,}09^\circ.
+    \end{gathered}
+    $$
+
+    **b)** Per trobar la distància a la línia de gol necessitem un altre angle. Calculem el del pal $A$:
+
+    $$
+    \begin{gathered}
+    \cos\widehat{A}=\frac{20^2+7{,}32^2-24^2}{2\cdot20\cdot7{,}32}\approx\frac{-122{,}42}{292{,}8}\approx-0{,}4181\\[5pt]
+    \Longrightarrow\ \widehat{A}\approx114{,}71^\circ.
+    \end{gathered}
+    $$
+
+    Com que l'angle és obtús, la perpendicular des de $P$ a la línia de gol cau **fora** de la porteria, més enllà del pal $A$:
+
+    <div class="trig-fig" data-fig="porteria" markdown="1"></div>
+
+    En el triangle rectangle $PHA$, l'angle en $A$ és $180^\circ-114{,}71^\circ=65{,}29^\circ$ i la hipotenusa és $\overline{PA}=20$ m:
+
+    $$d=20\sin65{,}29^\circ\approx18{,}17\ \text{m}.$$
+
+    **c)** El jugador està desplaçat cap a un costat. La distància $x=\overline{AH}$ ens diu quant queda per fora del pal:
+
+    $$x=20\cos65{,}29^\circ\approx8{,}36\ \text{m}.$$
+
+    És a $18{,}17$ m de la línia de gol i $8{,}36$ m per fora del pal: per això veu la porteria sota un angle tan petit.
+
+### Exercici 37
+
+Un pal vertical està clavat a la vora d'una carretera que fa pujada amb una inclinació de $12^\circ$. Quan el sol té una elevació de $50^\circ$, l'ombra del pal cau pendent avall i fa $6$ m.
+
+<div class="trig-fig" data-fig="pal-pendent" markdown="1"></div>
+
+- **a)** Quina altura $h$ té el pal?
+- **b)** Quina distància hi ha del capdamunt del pal a l'extrem de l'ombra?
+
+??? note "Mostra la solució"
+
+    El triangle $SBT$ no és rectangle. Primer n'hem de trobar els angles a partir del dibuix:
+
+    <div class="trig-fig" data-fig="pal-pendent" data-sol="1" markdown="1"></div>
+
+    * En $S$: el raig forma $50^\circ$ amb l'horitzontal i la carretera, $12^\circ$. Entre tots dos hi ha $50^\circ-12^\circ=38^\circ$.
+    * En $B$: el pal és perpendicular a l'horitzontal, i la carretera baixa $12^\circ$ per sota de l'horitzontal. L'angle és $90^\circ+12^\circ=102^\circ$.
+    * En $T$: $180^\circ-38^\circ-102^\circ=40^\circ$.
+
+    **a)** L'altura $h$ és oposada a l'angle de $38^\circ$, i el costat de $6$ m és oposat a l'angle de $40^\circ$. Pel teorema del sinus:
+
+    $$
+    \begin{gathered}
+    \frac{h}{\sin38^\circ}=\frac{6}{\sin40^\circ}\\[5pt]
+    \Longrightarrow\ h=\frac{6\sin38^\circ}{\sin40^\circ}\approx5{,}75\ \text{m}.
+    \end{gathered}
+    $$
+
+    **b)** La distància $\overline{ST}$ és oposada a l'angle de $102^\circ$:
+
+    $$\overline{ST}=\frac{6\sin102^\circ}{\sin40^\circ}\approx9{,}13\ \text{m}.$$

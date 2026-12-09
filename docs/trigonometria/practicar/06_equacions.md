@@ -1,10 +1,10 @@
 # Equacions trigonomètriques
 
-Exercicis 41–50. Intenta resoldre cada exercici abans de desplegar-ne la solució pas a pas.
+Exercicis 45–54. Intenta resoldre cada exercici abans de desplegar-ne la solució pas a pas.
 
 > Si no es diu res més, dona les solucions de la primera volta, $0^\circ\leq x<360^\circ$. Per obtenir-les totes, n'hi ha prou amb sumar-hi $360^\circ k$.
 
-### Exercici 41
+### Exercici 45
 
 Resol les equacions elementals següents i escriu-ne **totes** les solucions:
 
@@ -40,7 +40,7 @@ Resol les equacions elementals següents i escriu-ne **totes** les solucions:
 
     **Resposta:** $x=30^\circ+180^\circ k$
 
-### Exercici 42
+### Exercici 46
 
 Resol amb l'ajuda de la calculadora:
 
@@ -67,7 +67,7 @@ Resol amb l'ajuda de la calculadora:
 
     **Resposta:** $x\approx199{,}47^\circ$ i $x\approx340{,}53^\circ$ (tercer i quart quadrant, on el sinus és negatiu)
 
-### Exercici 43
+### Exercici 47
 
 Resol les equacions següents, en què l'argument no és només $x$:
 
@@ -105,7 +105,7 @@ Resol les equacions següents, en què l'argument no és només $x$:
 
     **Resposta:** $0^\circ$, $60^\circ$, $180^\circ$ i $240^\circ$
 
-### Exercici 44
+### Exercici 48
 
 Resol les equacions següents, que són de segon grau en una raó trigonomètrica:
 
@@ -150,7 +150,7 @@ Resol les equacions següents, que són de segon grau en una raó trigonomètric
 
     **Resposta:** $60^\circ$ i $300^\circ$
 
-### Exercici 45
+### Exercici 49
 
 Fes servir la identitat fonamental per escriure cada equació amb una sola raó, i resol-la:
 
@@ -219,7 +219,7 @@ Fes servir la identitat fonamental per escriure cada equació amb una sola raó,
 
     **Resposta:** $120^\circ$ i $240^\circ$
 
-### Exercici 46
+### Exercici 50
 
 Resol les equacions següents factoritzant:
 
@@ -260,7 +260,7 @@ Resol les equacions següents factoritzant:
 
     **Resposta:** $0^\circ$, $30^\circ$, $150^\circ$, $180^\circ$, $210^\circ$ i $330^\circ$
 
-### Exercici 47
+### Exercici 51
 
 Transforma aquestes equacions en unes altres on la incògnita sigui $\tan x$, i resol-les:
 
@@ -300,7 +300,7 @@ Transforma aquestes equacions en unes altres on la incògnita sigui $\tan x$, i 
 
     **Resposta:** $0^\circ$, $135^\circ$, $180^\circ$ i $315^\circ$
 
-### Exercici 48
+### Exercici 52
 
 Fes servir les fórmules trigonomètriques per resoldre:
 
@@ -381,7 +381,7 @@ Fes servir les fórmules trigonomètriques per resoldre:
 
     **Resposta:** $0^\circ$, $45^\circ$, $135^\circ$, $180^\circ$, $225^\circ$ i $315^\circ$
 
-### Exercici 49
+### Exercici 53
 
 Resol les equacions següents i **comprova** les solucions:
 
@@ -451,7 +451,7 @@ Resol les equacions següents i **comprova** les solucions:
 
     **Resposta:** $60^\circ$
 
-### Exercici 50
+### Exercici 54
 
 Resol el sistema següent, amb $x$ i $y$ entre $0^\circ$ i $90^\circ$:
 

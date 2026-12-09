@@ -1,10 +1,10 @@
 # Problemes
 
-Exercicis 57–71. Intenta resoldre cada problema abans de desplegar-ne la solució pas a pas.
+Exercicis 61–75. Intenta resoldre cada problema abans de desplegar-ne la solució pas a pas.
 
 > En tots els problemes, el primer pas és fer un **dibuix** amb les dades i decidir quins triangles hi apareixen. Els primers es resolen amb triangles rectangles; a partir del 65 calen els teoremes del sinus i del cosinus.
 
-### Exercici 57
+### Exercici 61
 
 Una rampa de $8$ m de longitud salva un desnivell d'$1{,}2$ m. Quin angle forma amb l'horitzontal? Quin és el seu pendent, en tant per cent?
 
@@ -20,7 +20,7 @@ Una rampa de $8$ m de longitud salva un desnivell d'$1{,}2$ m. Quin angle forma 
 
     **Resposta:** l'angle és de $8{,}63^\circ$ i el pendent, del $15{,}2\,\%$.
 
-### Exercici 58
+### Exercici 62
 
 Un estel està subjecte amb un fil de $60$ m, ben tibat, que forma un angle de $52^\circ$ amb el terra. A quina altura vola?
 
@@ -32,7 +32,7 @@ Un estel està subjecte amb un fil de $60$ m, ben tibat, que forma un angle de $
 
     **Resposta:** vola a uns $47{,}3$ m.
 
-### Exercici 59
+### Exercici 63
 
 Un arbre de $12$ m fa una ombra de $7$ m. Quin angle formen els raigs del Sol amb el terra en aquell moment?
 
@@ -44,7 +44,7 @@ Un arbre de $12$ m fa una ombra de $7$ m. Quin angle formen els raigs del Sol am
 
     **Resposta:** uns $59{,}7^\circ$.
 
-### Exercici 60
+### Exercici 64
 
 Resol aquestes dues qüestions sobre circumferències:
 
@@ -61,7 +61,7 @@ Resol aquestes dues qüestions sobre circumferències:
 
     $$r=15\sin20^\circ\approx5{,}13\ \text{cm}.$$
 
-### Exercici 61
+### Exercici 65
 
 Un far de $20$ m d'altura és dalt d'un promontori. Des d'un vaixell es veu el peu del far sota un angle de $15^\circ$ i el punt més alt sota un angle de $40^\circ$. Calcula l'altura del promontori.
 
@@ -95,7 +95,7 @@ Un far de $20$ m d'altura és dalt d'un promontori. Des d'un vaixell es veu el p
 
     **Resposta:** el promontori fa uns $9{,}4$ m.
 
-### Exercici 62
+### Exercici 66
 
 Una antena està subjecta a terra amb dos cables, un a cada banda, que formen amb el terra angles de $36^\circ$ i $48^\circ$. Els punts de subjecció estan alineats amb el peu de l'antena i disten $90$ m entre si. Calcula l'altura de l'antena.
 
@@ -121,7 +121,7 @@ Una antena està subjecta a terra amb dos cables, un a cada banda, que formen am
 
     **Resposta:** l'antena fa uns $39{,}5$ m.
 
-### Exercici 63
+### Exercici 67
 
 Des de la terrassa d'un edifici de $150$ m d'altura veiem, a l'altra banda del carrer, un edifici més baix. El punt més alt d'aquest edifici es veu sota un angle de depressió de $30^\circ$ (mesurat des de l'horitzontal cap avall), i el seu peu, sota un angle de depressió de $50^\circ$. Calcula l'amplada del carrer i l'altura de l'edifici més baix.
 
@@ -144,7 +144,7 @@ Des de la terrassa d'un edifici de $150$ m d'altura veiem, a l'altra banda del c
 
     **Resposta:** el carrer fa uns $125{,}9$ m d'amplada i l'edifici baix, uns $77{,}3$ m.
 
-### Exercici 64
+### Exercici 68
 
 Des d'un punt $P$ observem un avió que s'acosta sota un angle de $30^\circ$. Quinze segons després, l'angle és de $55^\circ$. Si l'avió vola horitzontalment a $3000$ m d'altura, quina és la seva velocitat?
 
@@ -170,7 +170,7 @@ Des d'un punt $P$ observem un avió que s'acosta sota un angle de $30^\circ$. Qu
 
     **Resposta:** uns $743$ km/h.
 
-### Exercici 65
+### Exercici 69
 
 Per construir un túnel entre dos punts $A$ i $C$ situats a banda i banda d'una muntanya, fixem un punt $B$ des del qual es veuen tots dos i mesurem $\overline{BA}=280$ m, $\overline{BC}=320$ m i l'angle $\widehat{ABC}=72^\circ$. Calcula la longitud del túnel i els angles $\widehat{A}$ i $\widehat{C}$ que en donen la direcció.
 
@@ -200,7 +200,7 @@ Per construir un túnel entre dos punts $A$ i $C$ situats a banda i banda d'una 
 
     **Resposta:** el túnel farà uns $354$ m; $\widehat A\approx59{,}2^\circ$ i $\widehat C\approx48{,}8^\circ$.
 
-### Exercici 66
+### Exercici 70
 
 Dos vaixells surten alhora del mateix port amb rumbs que formen un angle de $40^\circ$. L'un navega a $12$ km/h i l'altre a $15$ km/h. A quina distància són l'un de l'altre al cap de dues hores?
 
@@ -217,7 +217,7 @@ Dos vaixells surten alhora del mateix port amb rumbs que formen un angle de $40^
 
     **Resposta:** uns $19{,}3$ km.
 
-### Exercici 67
+### Exercici 71
 
 Dues forces de $18$ N i $30$ N actuen sobre el mateix punt i formen un angle de $45^\circ$. Calcula la intensitat de la resultant i l'angle que forma amb cadascuna de les forces.
 
@@ -243,7 +243,7 @@ Dues forces de $18$ N i $30$ N actuen sobre el mateix punt i formen un angle de 
 
     **Resposta:** la resultant és de $44{,}6$ N i forma $28{,}4^\circ$ amb la força de $18$ N i $16{,}6^\circ$ amb la de $30$ N.
 
-### Exercici 68
+### Exercici 72
 
 Per calcular l'àrea d'una parcel·la en forma de quadrilàter $ABCD$, n'hem mesurat els costats, $\overline{AB}=102$ m, $\overline{BC}=119$ m, $\overline{CD}=87$ m i $\overline{DA}=98$ m, i l'angle $\widehat A=70^\circ$. Quina àrea té?
 
@@ -270,7 +270,7 @@ Per calcular l'àrea d'una parcel·la en forma de quadrilàter $ABCD$, n'hem mes
 
     **Resposta:** $S=S_1+S_2\approx9410$ m².
 
-### Exercici 69
+### Exercici 73
 
 Des de dos punts $A$ i $B$ d'una vora d'un riu, separats $100$ m, veiem dos arbres $C$ i $D$ a l'altra vora. Hem mesurat els angles $\widehat{CAB}=82^\circ$, $\widehat{CBA}=25^\circ$, $\widehat{DAB}=40^\circ$ i $\widehat{DBA}=32^\circ$. Calcula la distància entre els dos arbres.
 
@@ -305,7 +305,7 @@ Des de dos punts $A$ i $B$ d'una vora d'un riu, separats $100$ m, veiem dos arbr
 
     **Resposta:** els arbres estan separats uns $37{,}4$ m.
 
-### Exercici 70
+### Exercici 74
 
 Volem mesurar l'altura d'una antena el peu de la qual és inaccessible. Ens situem en un punt $P$, exactament a l'oest de l'antena, i en veiem el punt més alt sota un angle de $60^\circ$. Caminem $25$ m cap al sud i, des del punt $Q$, l'angle és de $30^\circ$. Troba l'altura de l'antena.
 
@@ -333,7 +333,7 @@ Volem mesurar l'altura d'una antena el peu de la qual és inaccessible. Ens situ
 
     **Resposta:** $h\approx15{,}31$ m.
 
-### Exercici 71
+### Exercici 75
 
 Els costats d'un triangle $ABC$ són $a=10$ cm, $b=14$ cm i $c=7$ cm. Troba la longitud de la mitjana que surt del vèrtex $B$ (el segment que uneix $B$ amb el punt mitjà del costat oposat).
 
