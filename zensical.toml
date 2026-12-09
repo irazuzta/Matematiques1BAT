@@ -57,7 +57,7 @@ extra_css = [
   "stylesheets/extra.css?v=20261209",
   "stylesheets/laboratori.css?v=20261209",
   "stylesheets/equacions-lab.css?v=20261209",
-  "stylesheets/trig-lab.css?v=20261209",
+  "stylesheets/trig-lab.css?v=20261209b",
   "stylesheets/sistemes-lab.css?v=20261209",
 ]
 
