@@ -9,7 +9,7 @@ Calcula el valor exacte, a partir de les raons de $30^\circ$, $45^\circ$ i $60^\
 | | |
 |:--|:--|
 | **a)** $\cos75^\circ$ | **b)** $\sin105^\circ$ |
-| **c)** $\tan15^\circ$ | **d)** $\sin22^\circ\,30'$ |
+| **c)** $\tan15^\circ$ | **d)** $\sin22{,}5^\circ$ |
 
 ??? note "Mostra la solució"
 
@@ -49,7 +49,7 @@ Calcula el valor exacte, a partir de les raons de $30^\circ$, $45^\circ$ i $60^\
     \end{aligned}
     $$
 
-    **d)** $22^\circ\,30'=\dfrac{45^\circ}{2}$, del primer quadrant. Amb el sinus de l'angle meitat:
+    **d)** $22{,}5^\circ=\dfrac{45^\circ}{2}$, del primer quadrant. Amb el sinus de l'angle meitat:
 
     $$
     \begin{aligned}

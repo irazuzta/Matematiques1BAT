@@ -211,44 +211,44 @@ D'un triangle $ABC$ coneixem $a=4$ cm i $\beta=30^\circ$. Estudia quants triangl
 Resol els triangles següents, tenint en compte que pot ser que no hi hagi solució, que n'hi hagi una o que n'hi hagi dues:
 
 - **a)** $a=3$ m, $b=8$ m, $\alpha=25^\circ$
-- **b)** $a=12{,}6$ m, $b=26{,}4$ m, $\beta=124^\circ\,34'$
-- **c)** $a=82{,}6$ m, $b=115$ m, $\alpha=28^\circ\,4'$
+- **b)** $a=12{,}6$ m, $b=26{,}4$ m, $\beta=124{,}5^\circ$
+- **c)** $a=82{,}6$ m, $b=115$ m, $\alpha=28^\circ$
 
 ??? note "Mostra la solució"
 
     **a)** $\sin\beta=\dfrac{8\sin25^\circ}{3}\approx1{,}127>1$. **No hi ha cap triangle.**
 
-    **b)** Passem l'angle a graus: $\beta=124^\circ\,34'\approx124{,}57^\circ$.
+    **b)** Pel teorema del sinus:
 
     $$
     \begin{gathered}
-    \sin\alpha=\frac{12{,}6\sin124{,}57^\circ}{26{,}4}\approx0{,}3930\\[5pt]
-    \Longrightarrow\ \alpha_1\approx23{,}14^\circ,\quad\alpha_2\approx156{,}86^\circ.
+    \sin\alpha=\frac{12{,}6\sin124{,}5^\circ}{26{,}4}\approx0{,}3933\\[5pt]
+    \Longrightarrow\ \alpha_1\approx23{,}16^\circ,\quad\alpha_2\approx156{,}84^\circ.
     \end{gathered}
     $$
 
-    Com que $\beta$ ja és obtús, $\alpha$ ha de ser agut: només serveix $\alpha\approx23{,}14^\circ=23^\circ\,9'$. **Hi ha un sol triangle:**
+    Com que $\beta$ ja és obtús, $\alpha$ ha de ser agut: només serveix $\alpha\approx23{,}16^\circ$. **Hi ha un sol triangle:**
 
     $$
     \begin{gathered}
-    \gamma=180^\circ-124{,}57^\circ-23{,}14^\circ=32{,}29^\circ,\\[6pt]
-    c=\frac{26{,}4\sin32{,}29^\circ}{\sin124{,}57^\circ}\approx17{,}13\ \text{m}.
+    \gamma=180^\circ-124{,}5^\circ-23{,}16^\circ=32{,}34^\circ,\\[6pt]
+    c=\frac{26{,}4\sin32{,}34^\circ}{\sin124{,}5^\circ}\approx17{,}14\ \text{m}.
     \end{gathered}
     $$
 
-    **c)** Passem l'angle a graus: $\alpha=28^\circ\,4'\approx28{,}07^\circ$.
+    **c)** Pel teorema del sinus:
 
     $$
     \begin{gathered}
-    \sin\beta=\frac{115\sin28{,}07^\circ}{82{,}6}\approx0{,}6551\\[5pt]
-    \Longrightarrow\ \beta_1\approx40{,}92^\circ,\quad\beta_2\approx139{,}08^\circ.
+    \sin\beta=\frac{115\sin28^\circ}{82{,}6}\approx0{,}6536\\[5pt]
+    \Longrightarrow\ \beta_1\approx40{,}82^\circ,\quad\beta_2\approx139{,}18^\circ.
     \end{gathered}
     $$
 
-    Tots dos són compatibles amb $\alpha$, perquè $139{,}08^\circ+28{,}07^\circ<180^\circ$. **Hi ha dos triangles:**
+    Tots dos són compatibles amb $\alpha$, perquè $139{,}18^\circ+28^\circ<180^\circ$. **Hi ha dos triangles:**
 
-    * Amb $\beta_1\approx40{,}92^\circ$: $\gamma_1=180^\circ-28{,}07^\circ-40{,}92^\circ=111{,}01^\circ$ i $c_1=\dfrac{82{,}6\sin111{,}01^\circ}{\sin28{,}07^\circ}\approx163{,}89$ m.
-    * Amb $\beta_2\approx139{,}08^\circ$: $\gamma_2=180^\circ-28{,}07^\circ-139{,}08^\circ=12{,}86^\circ$ i $c_2=\dfrac{82{,}6\sin12{,}86^\circ}{\sin28{,}07^\circ}\approx39{,}06$ m.
+    * Amb $\beta_1\approx40{,}82^\circ$: $\gamma_1=180^\circ-28^\circ-40{,}82^\circ=111{,}18^\circ$ i $c_1=\dfrac{82{,}6\sin111{,}18^\circ}{\sin28^\circ}\approx164{,}05$ m.
+    * Amb $\beta_2\approx139{,}18^\circ$: $\gamma_2=180^\circ-28^\circ-139{,}18^\circ=12{,}82^\circ$ i $c_2=\dfrac{82{,}6\sin12{,}82^\circ}{\sin28^\circ}\approx39{,}03$ m.
 
 ### Exercici 33
 

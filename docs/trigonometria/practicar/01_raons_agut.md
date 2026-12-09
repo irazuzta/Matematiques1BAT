@@ -26,12 +26,12 @@ Calcula amb la calculadora, arrodonint a quatre decimals:
 
 | | |
 |:--|:--|
-| **a)** $\sin24^\circ$ | **b)** $\cos67^\circ\,30'$ |
-| **c)** $\tan81^\circ$ | **d)** $\sin5^\circ\,12'$ |
+| **a)** $\sin24^\circ$ | **b)** $\cos67{,}5^\circ$ |
+| **c)** $\tan81^\circ$ | **d)** $\sin5{,}2^\circ$ |
 
 ??? note "Mostra la solució"
 
-    Comprovem que la calculadora és en mode graus (**D**). Per introduir els minuts fem servir la tecla ${}^\circ\,{}'\,{}''$, o bé els passem a graus: $30'=0{,}5^\circ$ i $12'=0{,}2^\circ$.
+    Comprovem que la calculadora és en mode graus (**D**).
 
     **a)** $\sin24^\circ\approx0{,}4067$
 
@@ -43,7 +43,7 @@ Calcula amb la calculadora, arrodonint a quatre decimals:
 
 ### Exercici 3
 
-Troba, amb la calculadora, l'angle agut $\alpha$ en cada cas. Dona'l en graus, minuts i segons.
+Troba, amb la calculadora, l'angle agut $\alpha$ en cada cas. Dona'l en graus, arrodonit a dos decimals.
 
 | | |
 |:--|:--|
@@ -52,15 +52,15 @@ Troba, amb la calculadora, l'angle agut $\alpha$ en cada cas. Dona'l en graus, m
 
 ??? note "Mostra la solució"
 
-    Fem servir les funcions inverses (SHIFT $\sin$, SHIFT $\cos$, SHIFT $\tan$) i després la tecla ${}^\circ\,{}'\,{}''$.
+    Fem servir les funcions inverses (SHIFT $\sin$, SHIFT $\cos$, SHIFT $\tan$), amb la calculadora en mode graus.
 
-    **a)** $\alpha=\arcsin0{,}35\approx20{,}49^\circ=20^\circ\,29'\,14''$
+    **a)** $\alpha=\arcsin0{,}35\approx20{,}49^\circ$
 
-    **b)** $\alpha=\arccos0{,}82\approx34{,}92^\circ=34^\circ\,54'\,55''$
+    **b)** $\alpha=\arccos0{,}82\approx34{,}92^\circ$
 
-    **c)** $\alpha=\arctan2{,}4\approx67{,}38^\circ=67^\circ\,22'\,48''$
+    **c)** $\alpha=\arctan2{,}4\approx67{,}38^\circ$
 
-    **d)** $\alpha=\arcsin0{,}75\approx48{,}59^\circ=48^\circ\,35'\,25''$
+    **d)** $\alpha=\arcsin0{,}75\approx48{,}59^\circ$
 
 ### Exercici 4
 
@@ -96,6 +96,7 @@ Fes servir les relacions fonamentals per trobar les altres dues raons trigonomè
 |:--|:--|
 | **a)** $\sin\alpha=\dfrac35$ | **b)** $\cos\alpha=\dfrac{\sqrt5}{3}$ |
 | **c)** $\sin\alpha=0{,}28$ | **d)** $\tan\alpha=3$ |
+| **e)** $\cos\alpha=\dfrac14$ | **f)** $\tan\alpha=\dfrac{\sqrt2}{2}$ |
 
 ??? note "Mostra la solució"
 
@@ -131,6 +132,27 @@ Fes servir les relacions fonamentals per trobar les altres dues raons trigonomè
     \sin\alpha=\tan\alpha\cdot\cos\alpha=\frac{3\sqrt{10}}{10}.
     \end{gathered}
     $$
+
+    **e)** De la identitat fonamental:
+
+    $$
+    \begin{gathered}
+    \sin^2\alpha=1-\frac{1}{16}=\frac{15}{16}\ \Longrightarrow\ \sin\alpha=\frac{\sqrt{15}}{4},\\[6pt]
+    \tan\alpha=\frac{\sqrt{15}/4}{1/4}=\sqrt{15}.
+    \end{gathered}
+    $$
+
+    **f)** Fem servir $1+\tan^2\alpha=\dfrac{1}{\cos^2\alpha}$:
+
+    $$
+    \begin{gathered}
+    1+\frac12=\frac{1}{\cos^2\alpha}\ \Longrightarrow\ \cos^2\alpha=\frac23,\\[6pt]
+    \cos\alpha=\sqrt{\frac23}=\frac{\sqrt6}{3},\\[6pt]
+    \sin\alpha=\tan\alpha\cdot\cos\alpha=\frac{\sqrt2}{2}\cdot\frac{\sqrt6}{3}=\frac{\sqrt3}{3}.
+    \end{gathered}
+    $$
+
+    Comprovació: $\sin^2\alpha+\cos^2\alpha=\dfrac13+\dfrac23=1$.
 
 ### Exercici 6
 
