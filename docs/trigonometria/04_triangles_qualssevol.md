@@ -57,7 +57,17 @@ El teorema relaciona **dues parelles** costat–angle oposat. Per tant, el podem
 
 Quan la incògnita és un **angle**, el teorema del sinus ens dona el seu sinus. I ja sabem que, entre $0^\circ$ i $180^\circ$, hi ha **dos angles amb el mateix sinus**: un d'agut, $\beta$, i un d'obtús, $180^\circ-\beta$. La calculadora només dona l'agut. Cal estudiar si l'obtús també és possible.
 
+<div class="no-print" markdown="1">
+
 A la figura coneixem l'angle $\alpha=30^\circ$, el costat $b=4$ i el costat oposat $a$. Canvia la longitud de $a$ i observa quants triangles es poden construir:
+
+</div>
+
+<div class="only-print" markdown="1">
+
+A la figura coneixem l'angle $\alpha=30^\circ$, el costat $b=4$ i el costat oposat $a$. Segons quant mesuri $a$, es poden construir cap, un o dos triangles:
+
+</div>
 
 <div class="trig-ambigu" data-alpha="30" data-b="4" data-a="3" markdown="1"></div>
 

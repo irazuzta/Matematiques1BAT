@@ -19,6 +19,7 @@ Fitxers generats (no s'han d'editar a mà, es tornen a generar):
     llibre/tex/<tema>/capitol.tex    contingut del tema
 """
 import html
+import json
 import math
 import os
 from fractions import Fraction
@@ -36,13 +37,22 @@ TEMES = {
     "nombres-reals": 1,
     "algebra": 2,
     "equacions": 3,
-    "geometria": 4,
-    "analisi": 5,
+    "trigonometria": 4,
+    "geometria": 5,
+    "analisi": 6,
 }
+# Adreça del web publicat (per als codis QR que porten als interactius)
+WEB = "https://irazuzta.github.io/Matematiques1BAT/"
 CURS = "1r de Batxillerat"
 
 # Context de la conversió: carpeta del fitxer Markdown i carpeta de sortida
-CTX = {"src": DOCS, "dest": DOCS}
+CTX = {"src": DOCS, "dest": DOCS, "tema": "", "stem": "", "figs": {}, "fig_i": 0}
+
+# Figures que el web dibuixa amb JavaScript: al llibre hi van com a PDF, fets
+# per llibre/figures.js («fotografies» del web en mode d'impressió).
+FIGURES = ("trig-fig", "trig-graph", "trig-semblanca", "trig-descobreix", "trig-unit",
+           "trig-ambigu", "trig-onada", "sys-demo")
+ESCALA_FIG = 0.75 * 0.75   # px del web -> pt del llibre (0,75) i una mica més petites (0,75)
 
 CAIXES = {  # tipus d'avís del web -> entorn de apunts.sty
     "abstract": "definicio",
@@ -376,6 +386,8 @@ def html_block(block, amplada="0.62\\linewidth"):
         return divisio_llarga(block)
     if "ineq-demo" in cls:
         return grafica_inequacio(block.split("\n")[0], amplada)
+    if any(c in FIGURES for c in cls.split()):
+        return figura(amplada)
     if "ineq-pair" in cls:
         cols = []
         for fill in _fills(block.split("\n")[1:-1]):
@@ -389,6 +401,36 @@ def html_block(block, amplada="0.62\\linewidth"):
         inner = block.split("\n")[1:-1]
         return blocks(inner)
     raise ValueError("Bloc HTML sense conversió: " + block[:80])
+
+
+def figura(amplada):
+    """Figura (o interactiu) del web: el PDF fet per llibre/figures.js, en el mateix ordre."""
+    llista = CTX["figs"].get(CTX["stem"], [])
+    i = CTX["fig_i"]
+    CTX["fig_i"] += 1
+    if i >= len(llista):
+        sys.exit("Falten figures de %s.md: construeix el web (zensical build) i executa "
+                 "node llibre/figures.js %s" % (CTX["stem"], CTX["tema"]))
+    f = llista[i]
+    path = os.path.relpath(os.path.join(LLIBRE, "fig", CTX["tema"], f["file"]), CTX["dest"]).replace(os.sep, "/")
+    amp = "0.85\\linewidth" if amplada == "0.62\\linewidth" else amplada
+    wpt = f["w"] * ESCALA_FIG
+    img = "\\includegraphics[width=%.1fpt, max width=%s, max height=8cm]{%s}" % (wpt, amp, path)
+    if not f.get("interactiu"):
+        return "\\begin{center}\n%s\n\\end{center}" % img
+    # Interactiu: codi QR cap a la mateixa secció del web
+    url = WEB + "%s/%s/" % (CTX["tema"], CTX["stem"]) + ("#" + f["anchor"] if f.get("anchor") else "")
+    u = url.replace("#", "\\#").replace("%", "\\%")
+    qr = "\\href{%s}{\\qrcode[height=1.5cm]{%s}}" % (u, u)
+    peu = "{\\scriptsize\\itshape Versió}\\\\{\\scriptsize\\itshape interactiva}"
+    if wpt <= 290 and amplada == "0.62\\linewidth":
+        return ("\\begin{center}\n\\begin{tabular}{@{}c@{\\hspace{8mm}}c@{}}\n"
+                "\\raisebox{-.5\\height}{%s} &\n"
+                "\\raisebox{-.5\\height}{\\begin{tabular}{@{}c@{}}%s\\\\[1mm]%s\\end{tabular}}\n"
+                "\\end{tabular}\n\\end{center}") % (img, qr, peu)
+    return ("\\begin{center}\n%s\n\\end{center}\n"
+            "\\vspace{-1mm}\\noindent\\hfill\\begin{tabular}{@{}r@{\\hspace{2mm}}c@{}}"
+            "{\\scriptsize\\itshape Versió interactiva} & \\raisebox{-.5\\height}{%s}\\end{tabular}") % (img, qr)
 
 
 # ---------------------------------------------------------------- blocs Markdown
@@ -588,6 +630,8 @@ def capitol(tema):
     titol = None
     for rel in fitxers:
         CTX["src"] = os.path.dirname(os.path.join(DOCS, rel))
+        CTX["stem"] = os.path.splitext(os.path.basename(rel))[0]
+        CTX["fig_i"] = 0
         lines = llegeix(os.path.join(DOCS, rel))
         if rel.endswith("index.md"):
             # Introducció del tema: el títol fa de capítol i el text que hi ha
@@ -623,6 +667,9 @@ def genera(tema):
     num = TEMES[tema]
     dest = os.path.join(LLIBRE, "tex", tema)
     CTX["dest"] = dest
+    CTX["tema"] = tema
+    manifest = os.path.join(LLIBRE, "fig", tema, "figures.json")
+    CTX["figs"] = json.load(open(manifest, encoding="utf-8")) if os.path.exists(manifest) else {}
     titol, cos = capitol(tema)
     os.makedirs(dest, exist_ok=True)
     capcalera = "%% Contingut generat per llibre/llibre.py a partir de docs/%s/.\n%% No l'editis a mà: torna'l a generar.\n\n" % tema

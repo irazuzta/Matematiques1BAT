@@ -23,6 +23,7 @@
 \RequirePackage[a4paper,twoside,inner=2.7cm,outer=2.2cm,top=2.6cm,bottom=2.6cm,
   headheight=14pt,headsep=0.8cm,footskip=1.2cm]{geometry}
 \setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1.5em} % evita línies que surten del marge
 \setlength{\parskip}{0.55em plus 0.2em minus 0.1em}
 \linespread{1.06}
 \raggedbottom
@@ -133,6 +134,7 @@
 
 % ---------- Imatges i gràfiques ----------
 \RequirePackage[export]{adjustbox}   % max width per a les imatges
+\RequirePackage{qrcode}               % codis QR cap als interactius del web
 \RequirePackage{pgfplots}
 \pgfplotsset{compat=1.18}
 \definecolor{corba}{HTML}{3F51B5}       % gràfica de la funció

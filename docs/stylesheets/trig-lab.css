@@ -520,3 +520,39 @@
     display: none;
   }
 }
+
+/* ---- mode d'impressió (?print=1): fotografies per al llibre en PDF ---- */
+.trig-print .trig-box .tg-t,
+.trig-print .trig-box .tg-t.tg-up,
+.trig-print .trig-box .tg-tick,
+.trig-print .trig-box .tg-quad {
+  font-family: "TeX Gyre Pagella", "Palatino Linotype", serif;
+}
+
+.trig-printgrid {
+  display: grid;
+  gap: 0.6rem 1rem;
+}
+
+.trig-printgrid.is-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.trig-printgrid.is-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.trig-printcell .trig-read {
+  margin: 0;
+}
+
+.trig-printcap {
+  font-size: 0.75rem;
+  line-height: 1.5;
+  margin: 0.2rem 0 0;
+  text-align: center;
+}
+
+.trig-printcell .tg-t {
+  font-size: 17px;
+}

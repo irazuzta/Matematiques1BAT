@@ -18,7 +18,17 @@ Fixem-nos en el que hem fet: el quocient **altura / ombra** és el mateix en els
 !!! tip "Propietat: triangles rectangles semblants"
     Si dos triangles rectangles tenen un angle agut igual, $\alpha$, llavors són **semblants** (tenen els tres angles iguals: $90^\circ$, $\alpha$ i $90^\circ-\alpha$). Pel **teorema de Tales**, els seus costats són proporcionals i, per tant, el quocient entre dos costats corresponents és el mateix en tots dos triangles.
 
+<div class="no-print" markdown="1">
+
 Mou el control de l'angle a la figura següent. Els tres triangles tenen mides diferents, però mentre l'angle $\alpha$ no canvia, els quocients entre els costats són **iguals** en els tres. Si canvies l'angle, canvien els quocients: depenen només de $\alpha$.
+
+</div>
+
+<div class="only-print" markdown="1">
+
+A la figura següent hi ha tres triangles de mides diferents amb el mateix angle $\alpha=35^\circ$. Els quocients entre els costats són **iguals** en els tres, i només canvien si canvia l'angle: depenen només de $\alpha$.
+
+</div>
 
 <div class="trig-semblanca" data-alpha="35" markdown="1"></div>
 

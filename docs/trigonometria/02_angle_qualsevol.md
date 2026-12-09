@@ -37,7 +37,17 @@ $$\sin\alpha=\frac{\overline{AP}}{1}=\text{ordenada de }P,\qquad\cos\alpha=\frac
 
 ### I si $P$ surt del primer quadrant?
 
+<div class="no-print" markdown="1">
+
 Què passa si continuem obrint l'angle i el punt $P$ passa al segon quadrant, o encara més enllà? Mou el punt i descobreix què passa als altres quadrants:
+
+</div>
+
+<div class="only-print" markdown="1">
+
+Què passa si continuem obrint l'angle i el punt $P$ passa al segon quadrant, o encara més enllà? La figura mostra el punt $P$ en cadascun dels quatre quadrants:
+
+</div>
 
 <div class="trig-descobreix" data-angle="40" markdown="1"></div>
 
@@ -58,7 +68,17 @@ El punt $P$ continua tenint unes coordenades, però ara poden ser **negatives** 
 
 Aquesta definició **amplia** l'anterior sense contradir-la: per als angles aguts dona exactament el mateix resultat. La novetat és que ara el sinus i el cosinus poden ser **negatius** o **zero**, segons on caigui el punt $P$.
 
+<div class="no-print" markdown="1">
+
 Ara ja podem posar nom a tot el que hem vist. Arrossega el punt $P$ (o mou el control) i observa com canvien les tres raons: el segment blau és el sinus, el verd és el cosinus i el taronja, sobre la recta $x=1$, és la tangent.
+
+</div>
+
+<div class="only-print" markdown="1">
+
+Ara ja podem posar nom a tot el que hem vist. A la figura, per a un angle de $130^\circ$, el segment blau és el sinus, el verd és el cosinus i el taronja, sobre la recta $x=1$, és la tangent.
+
+</div>
 
 <div class="trig-unit" data-mode="raons" data-angle="130" markdown="1"></div>
 
@@ -157,9 +177,13 @@ Un gir pot ser més gran que una volta, i també es pot fer en sentit horari: en
 
 Arribem al punt clau. Les raons de qualsevol angle es poden escriure a partir de les d'un angle **agut**, que anomenem **angle de referència**: és l'angle agut que forma el radi $OP$ amb l'eix de les $x$. Només cal fixar-se en les **simetries** de la circumferència.
 
+<div class="no-print" markdown="1">
+
 Mou el punt a la figura: el triangle gris és el del primer quadrant amb el mateix angle de referència. Els dos triangles són iguals, i només canvien els signes.
 
 <div class="trig-unit" data-mode="reduccio" data-angle="150" markdown="1"></div>
+
+</div>
 
 ### Segon quadrant: angles suplementaris
 
@@ -238,7 +262,17 @@ $$
 
 ## El camí invers: de la raó a l'angle
 
+<div class="no-print" markdown="1">
+
 Ara podem respondre la pregunta del començament. Si coneixem el valor d'una raó, **quins angles la tenen?** La figura següent ho mostra: tria un valor $k$ i observa quins punts de la circumferència tenen ordenada $k$.
+
+</div>
+
+<div class="only-print" markdown="1">
+
+Ara podem respondre la pregunta del començament. Si coneixem el valor d'una raó, **quins angles la tenen?** A la figura, la recta horitzontal $y=\frac12$ talla la circumferència en els dos punts que tenen ordenada $\frac12$.
+
+</div>
 
 <div class="trig-unit" data-mode="equacio" data-rao="sin" data-k="0.5" markdown="1"></div>
 

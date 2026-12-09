@@ -16,6 +16,11 @@
 
   var NS = "http://www.w3.org/2000/svg";
   var DEG = Math.PI / 180;
+  /* Mode d'impressió (?print=1): el fa servir llibre/figures.js per fer les
+     «fotografies» de les figures per al llibre en PDF. Els interactius es
+     dibuixen en un estat fix (o en diverses vinyetes) i sense controls. */
+  var PRINT = typeof location !== "undefined" && /[?&]print=1\b/.test(location.search);
+  if (PRINT && typeof document !== "undefined") document.documentElement.classList.add("trig-print");
 
   /* ---------------- utilitats ---------------- */
 
@@ -597,6 +602,7 @@
     }
     var s = slider(ctl, "Angle α", 10, 80, 1, +(node.getAttribute("data-alpha") || 35), draw);
     draw(+s.input.value);
+    if (PRINT) ctl.style.display = "none";
   }
 
   /* ---------------- circumferència goniomètrica ---------------- */
@@ -945,6 +951,7 @@
       ctl.appendChild(bt);
     }
     redraw();
+    if (PRINT) ctl.style.display = "none";
   }
 
   /* ---------------- descoberta dels quadrants ---------------- */
@@ -957,7 +964,35 @@
     0: "$P$ és sobre un **eix**: una de les dues coordenades és $0$ i el triangle desapareix.",
   };
 
+  /* Versió per imprimir: quatre vinyetes, una per quadrant */
+  function printDescobreix(node) {
+    figWrap(node);
+    var grid = el("div", "trig-printgrid is-4");
+    node.appendChild(grid);
+    [40, 130, 220, 310].forEach(function (a) {
+      var cell = el("div", "trig-printcell");
+      grid.appendChild(cell);
+      var L = 1.35;
+      var c = new Canvas(cell, { x0: -L, x1: L, y0: -L, y1: L, w: 220, label: "Punt P al quadrant de " + a + "°" });
+      var co = Math.cos(a * DEG), si = Math.sin(a * DEG);
+      c.line(-L + 0.05, 0, L - 0.05, 0, "tg-axis");
+      c.line(0, -L + 0.05, 0, L - 0.05, "tg-axis");
+      c.circle(0, 0, 1, "tg-circ");
+      c.arc(0, 0, 0.25, 0, a, "tg-ang tg-c-ang");
+      c.poly([[0, 0], [co, 0], [co, si]], "tg-tri");
+      c.line(co, 0, co, si, "tg-sin tg-thick");
+      c.line(0, 0, co, 0, "tg-cos tg-thick");
+      c.line(0, 0, co, si, "tg-main");
+      c.dot(co, si, "tg-c-ang", null, 5);
+      c.text(co, si, "P", "tg-lab", co >= 0 ? "start" : "end", co >= 0 ? 8 : -8, si >= 0 ? -8 : 13);
+      var q = quadrant(a);
+      cell.appendChild(el("p", "trig-printcap", tex("\\alpha=" + a + "^\\circ") + " · " + QN[q] + " quadrant<br>" +
+        tex("P\\approx(" + num(co, 2) + ";\\ " + num(si, 2) + ")")));
+    });
+  }
+
   function mountDescobreix(node) {
+    if (PRINT) return printDescobreix(node);
     figWrap(node);
     var box = el("div", "trig-figbox");
     node.appendChild(box);
@@ -1066,8 +1101,22 @@
 
   /* ---------------- cas ambigu del teorema del sinus ---------------- */
 
-  function mountAmbigu(node) {
-    figWrap(node);
+  function mountAmbigu(node, cell) {
+    if (PRINT && !cell) {
+      figWrap(node);
+      var grid = el("div", "trig-printgrid is-3");
+      node.appendChild(grid);
+      [1.5, 3, 5].forEach(function (a) {
+        var sub = el("div", "trig-printcell");
+        sub.setAttribute("data-alpha", node.getAttribute("data-alpha") || "30");
+        sub.setAttribute("data-b", node.getAttribute("data-b") || "4");
+        sub.setAttribute("data-a", String(a));
+        grid.appendChild(sub);
+        mountAmbigu(sub, true);
+      });
+      return;
+    }
+    if (!cell) figWrap(node);
     var al = +(node.getAttribute("data-alpha") || 30), b = +(node.getAttribute("data-b") || 4);
     var box = el("div", "trig-figbox");
     node.appendChild(box);
@@ -1075,7 +1124,9 @@
     node.appendChild(ctl);
     var read = el("div", "trig-read");
     node.appendChild(read);
-    var c = new Canvas(box, { x0: -2.6, x1: 9.7, y0: -0.8, y1: 3.4, w: 600, maxw: 640, label: "Cas ambigu del teorema del sinus" });
+    var c = cell
+      ? new Canvas(box, { x0: -1.6, x1: 8.4, y0: -0.8, y1: 3.3, w: 300, label: "Cas ambigu del teorema del sinus" })
+      : new Canvas(box, { x0: -2.6, x1: 9.7, y0: -0.8, y1: 3.4, w: 600, maxw: 640, label: "Cas ambigu del teorema del sinus" });
     // la circumferència de radi a pot sortir de la figura: la retallem perquè no tapi el text
     c.svg.classList.add("is-clipped");
     var dyn = c.group("");
@@ -1133,11 +1184,17 @@
       else if (Math.abs(a - h) < 0.005) msg = "Com que " + tex("a=h") + ", hi ha <strong>un sol triangle</strong>, i és rectangle.";
       else if (xs.length === 2) msg = "Com que " + tex("h<a<b") + ", la circumferència talla la base en dos punts: <strong>hi ha dos triangles</strong> (un amb " + tex("\\beta") + " agut i un altre amb " + tex("\\beta") + " obtús).";
       else msg = "Com que " + tex("a\\geq b") + ", l'altre punt de tall (el blanc) queda a l'esquerra d'" + tex("A") + ", fora del costat de l'angle: <strong>hi ha un sol triangle</strong>.";
+      if (cell) {
+        var nT = !xs.length ? "cap triangle" : xs.length === 2 ? "dos triangles" : "un triangle";
+        read.innerHTML = "<p class='trig-printcap'>" + tex("a=" + at) + ": <strong>" + nT + "</strong></p>";
+        return;
+      }
       read.innerHTML = "<p class='trig-read__h'>" + tex("a=" + at + ",\\quad b=" + num(b, 2) + ",\\quad h=b\\sin\\alpha=" + ht) + "</p><p>" + msg + "</p>";
       sl.out.innerHTML = tex(at);
     }
     var sl = slider(ctl, "Costat a", 1, 6, 0.05, +(node.getAttribute("data-a") || 3), draw);
     draw(+sl.input.value);
+    if (PRINT) ctl.style.display = "none";
   }
 
   /* ---------------- de la circumferència a la gràfica ---------------- */
@@ -1224,6 +1281,7 @@
       }, 30);
     });
     ctl.appendChild(play);
+    if (PRINT) ctl.style.display = "none";
     draw(+sl.input.value);
   }
 

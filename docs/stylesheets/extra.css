@@ -136,6 +136,11 @@
   }
 }
 
+/* Text només per al llibre en PDF (llibre/llibre.py l'inclou): al web no es mostra. */
+.only-print {
+  display: none !important;
+}
+
 /* Elements només per a la versió en línia (no entren al llibre imprimible). */
 @media print {
   .no-print {

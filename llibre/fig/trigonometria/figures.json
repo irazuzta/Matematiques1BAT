@@ -1,0 +1,345 @@
+{
+ "01_raons_angle_agut": [
+  {
+   "n": 1,
+   "file": "01_raons_angle_agut-01.pdf",
+   "cls": "trig-semblanca",
+   "mode": "",
+   "anchor": "la-idea-de-partida-triangles-semblants",
+   "interactiu": true,
+   "w": 560,
+   "h": 525
+  },
+  {
+   "n": 2,
+   "file": "01_raons_angle_agut-02.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "definicio-de-les-raons-trigonometriques",
+   "interactiu": false,
+   "w": 460,
+   "h": 292
+  },
+  {
+   "n": 3,
+   "file": "01_raons_angle_agut-03.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "interpretacio-geometrica",
+   "interactiu": false,
+   "w": 420,
+   "h": 327
+  },
+  {
+   "n": 4,
+   "file": "01_raons_angle_agut-04.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "angles-notables",
+   "interactiu": false,
+   "w": 560,
+   "h": 278
+  }
+ ],
+ "02_angle_qualsevol": [
+  {
+   "n": 1,
+   "file": "02_angle_qualsevol-01.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "la-circumferencia-goniometrica",
+   "interactiu": false,
+   "w": 540,
+   "h": 411
+  },
+  {
+   "n": 2,
+   "file": "02_angle_qualsevol-02.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "el-primer-quadrant-el-que-ja-sabem",
+   "interactiu": false,
+   "w": 440,
+   "h": 330
+  },
+  {
+   "n": 3,
+   "file": "02_angle_qualsevol-03.pdf",
+   "cls": "trig-descobreix",
+   "mode": "",
+   "anchor": "i-si-p-surt-del-primer-quadrant",
+   "interactiu": true,
+   "w": 900,
+   "h": 268
+  },
+  {
+   "n": 4,
+   "file": "02_angle_qualsevol-04.pdf",
+   "cls": "trig-unit",
+   "mode": "raons",
+   "anchor": "i-si-p-surt-del-primer-quadrant",
+   "interactiu": true,
+   "w": 560,
+   "h": 466
+  },
+  {
+   "n": 5,
+   "file": "02_angle_qualsevol-05.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "mesura-dangles-graus-i-radians",
+   "interactiu": false,
+   "w": 340,
+   "h": 281
+  },
+  {
+   "n": 6,
+   "file": "02_angle_qualsevol-06.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "segon-quadrant-angles-suplementaris",
+   "interactiu": false,
+   "w": 300,
+   "h": 274
+  },
+  {
+   "n": 7,
+   "file": "02_angle_qualsevol-07.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "tercer-quadrant-angles-que-difereixen-en-180circ",
+   "interactiu": false,
+   "w": 300,
+   "h": 274
+  },
+  {
+   "n": 8,
+   "file": "02_angle_qualsevol-08.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "quart-quadrant-angles-oposats",
+   "interactiu": false,
+   "w": 300,
+   "h": 274
+  },
+  {
+   "n": 9,
+   "file": "02_angle_qualsevol-09.pdf",
+   "cls": "trig-unit",
+   "mode": "equacio",
+   "anchor": "el-cami-invers-de-la-rao-a-langle",
+   "interactiu": true,
+   "w": 560,
+   "h": 530
+  }
+ ],
+ "03_triangles_rectangles": [
+  {
+   "n": 1,
+   "file": "03_triangles_rectangles-01.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "notacio",
+   "interactiu": false,
+   "w": 420,
+   "h": 289
+  },
+  {
+   "n": 2,
+   "file": "03_triangles_rectangles-02.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "dos-resultats-utils",
+   "interactiu": false,
+   "w": 330,
+   "h": 251
+  },
+  {
+   "n": 3,
+   "file": "03_triangles_rectangles-03.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "dos-resultats-utils",
+   "interactiu": false,
+   "w": 330,
+   "h": 218
+  },
+  {
+   "n": 4,
+   "file": "03_triangles_rectangles-04.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "lestrategia-de-laltura",
+   "interactiu": false,
+   "w": 440,
+   "h": 326
+  },
+  {
+   "n": 5,
+   "file": "03_triangles_rectangles-05.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "lestrategia-de-laltura",
+   "interactiu": false,
+   "w": 320,
+   "h": 294
+  },
+  {
+   "n": 6,
+   "file": "03_triangles_rectangles-06.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "problemes-de-doble-observacio",
+   "interactiu": false,
+   "w": 560,
+   "h": 292
+  }
+ ],
+ "04_triangles_qualssevol": [
+  {
+   "n": 1,
+   "file": "04_triangles_qualssevol-01.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "",
+   "interactiu": false,
+   "w": 440,
+   "h": 280
+  },
+  {
+   "n": 2,
+   "file": "04_triangles_qualssevol-02.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "teorema-del-sinus",
+   "interactiu": false,
+   "w": 440,
+   "h": 293
+  },
+  {
+   "n": 3,
+   "file": "04_triangles_qualssevol-03.pdf",
+   "cls": "trig-ambigu",
+   "mode": "",
+   "anchor": "el-cas-ambigu-quan-busquem-un-angle",
+   "interactiu": true,
+   "w": 900,
+   "h": 169
+  },
+  {
+   "n": 4,
+   "file": "04_triangles_qualssevol-04.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "teorema-del-cosinus",
+   "interactiu": false,
+   "w": 600,
+   "h": 221
+  },
+  {
+   "n": 5,
+   "file": "04_triangles_qualssevol-05.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "teorema-del-cosinus",
+   "interactiu": false,
+   "w": 440,
+   "h": 293
+  }
+ ],
+ "05_formules_equacions": [
+  {
+   "n": 1,
+   "file": "05_formules_equacions-01.pdf",
+   "cls": "trig-unit",
+   "mode": "equacio",
+   "anchor": "equacions-elementals",
+   "interactiu": true,
+   "w": 560,
+   "h": 558
+  }
+ ],
+ "06_funcions": [
+  {
+   "n": 1,
+   "file": "06_funcions-01.pdf",
+   "cls": "trig-onada",
+   "mode": "",
+   "anchor": "de-la-circumferencia-a-la-grafica",
+   "interactiu": true,
+   "w": 720,
+   "h": 217
+  },
+  {
+   "n": 2,
+   "file": "06_funcions-02.pdf",
+   "cls": "trig-graph",
+   "mode": "",
+   "anchor": "les-funcions-sinus-i-cosinus",
+   "interactiu": false,
+   "w": 720,
+   "h": 179
+  },
+  {
+   "n": 3,
+   "file": "06_funcions-03.pdf",
+   "cls": "trig-graph",
+   "mode": "",
+   "anchor": "les-funcions-sinus-i-cosinus",
+   "interactiu": false,
+   "w": 720,
+   "h": 179
+  },
+  {
+   "n": 4,
+   "file": "06_funcions-04.pdf",
+   "cls": "trig-graph",
+   "mode": "",
+   "anchor": "la-funcio-tangent",
+   "interactiu": false,
+   "w": 720,
+   "h": 168
+  },
+  {
+   "n": 5,
+   "file": "06_funcions-05.pdf",
+   "cls": "trig-graph",
+   "mode": "",
+   "anchor": "amplitud-i-periode",
+   "interactiu": false,
+   "w": 446,
+   "h": 311
+  },
+  {
+   "n": 6,
+   "file": "06_funcions-06.pdf",
+   "cls": "trig-graph",
+   "mode": "",
+   "anchor": "amplitud-i-periode",
+   "interactiu": false,
+   "w": 446,
+   "h": 311
+  },
+  {
+   "n": 7,
+   "file": "06_funcions-07.pdf",
+   "cls": "trig-graph",
+   "mode": "",
+   "anchor": "les-equacions-vistes-a-la-grafica",
+   "interactiu": false,
+   "w": 720,
+   "h": 130
+  },
+  {
+   "n": 8,
+   "file": "06_funcions-08.pdf",
+   "cls": "trig-graph",
+   "mode": "",
+   "anchor": "les-equacions-vistes-a-la-grafica",
+   "interactiu": false,
+   "w": 720,
+   "h": 168
+  }
+ ],
+ "07_nota_historica": []
+}

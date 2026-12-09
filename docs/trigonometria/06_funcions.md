@@ -6,7 +6,17 @@ Fins ara hem mirat el sinus, el cosinus i la tangent com a **raons**: nombres as
 
 Imagina un punt $P$ que gira sobre la circumferència goniomètrica, com la vàlvula d'una roda de bicicleta. A mesura que avança, la seva **altura** puja i baixa. Si representem aquesta altura en funció del **camí recorregut**, obtenim una corba en forma d'ona.
 
+<div class="no-print" markdown="1">
+
 Mou el control (o prem «Reprodueix») i observa com l'arc recorregut sobre la circumferència, en taronja, es «desenrotlla» sobre l'eix horitzontal, i com l'altura del punt, en blau, es converteix en l'ordenada de la gràfica.
+
+</div>
+
+<div class="only-print" markdown="1">
+
+A la figura, el punt ha girat $120^\circ$: l'arc recorregut sobre la circumferència, en taronja, s'ha «desenrotllat» sobre l'eix horitzontal, i l'altura del punt, en blau, és l'ordenada de la gràfica.
+
+</div>
 
 <div class="trig-onada" data-f="sin" data-angle="120" markdown="1"></div>
 
