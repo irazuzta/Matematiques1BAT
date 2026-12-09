@@ -39,25 +39,26 @@ nav = [
 ]
 
 # extra_css = ["stylesheets/extra.css"]
+# ?v=AAAAMMDD: canvia la data quan modifiquis aquests fitxers, perquè el navegador no faci servir la versió antiga
 extra_javascript = [
   "assets/katex/katex.min.js",
   "assets/katex/contrib/auto-render.min.js",
-  "javascripts/katex.js",
-  "javascripts/polinomis-engine.js",
-  "javascripts/laboratori.js",
-  "javascripts/equacions-engine.js",
-  "javascripts/equacions-lab.js",
-  "javascripts/trig-lab.js",
-  "javascripts/sistemes-lab.js",
+  "javascripts/katex.js?v=20261209",
+  "javascripts/polinomis-engine.js?v=20261209",
+  "javascripts/laboratori.js?v=20261209",
+  "javascripts/equacions-engine.js?v=20261209",
+  "javascripts/equacions-lab.js?v=20261209",
+  "javascripts/trig-lab.js?v=20261209",
+  "javascripts/sistemes-lab.js?v=20261209",
 ]
 
 extra_css = [
   "assets/katex/katex.min.css",
-  "stylesheets/extra.css",
-  "stylesheets/laboratori.css",
-  "stylesheets/equacions-lab.css",
-  "stylesheets/trig-lab.css",
-  "stylesheets/sistemes-lab.css",
+  "stylesheets/extra.css?v=20261209",
+  "stylesheets/laboratori.css?v=20261209",
+  "stylesheets/equacions-lab.css?v=20261209",
+  "stylesheets/trig-lab.css?v=20261209",
+  "stylesheets/sistemes-lab.css?v=20261209",
 ]
 
 [project.theme]
