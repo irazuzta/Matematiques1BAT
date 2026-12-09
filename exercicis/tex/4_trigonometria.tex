@@ -1,0 +1,867 @@
+\documentclass[13pt,a4paper]{extarticle}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{Latin Modern Roman}
+\setmathfont{Latin Modern Math}
+\usepackage{amsmath}
+\usepackage{mathtools}
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{enumitem}
+\usepackage{array}
+\usepackage{multicol}
+\setlength{\columnsep}{1.2em}
+\usepackage{graphicx}
+\usepackage{needspace}
+\graphicspath{{../../llibre/fig/trigonometria-practicar/}}
+\usepackage{eurosym}
+\linespread{1.04}
+\renewcommand{\arraystretch}{1.28}
+\usepackage{newunicodechar}
+\newunicodechar{·}{\kern-.13em\textperiodcentered\kern-.13em}
+\usepackage{parskip}
+\setlength{\parindent}{0pt}
+\newif\ifsolucions
+\solucionstrue
+\begin{document}
+\section*{Exercicis i problemes}
+
+\begin{quote}\small Llistat d'exercicis per practicar i consolidar els continguts del bloc. Segueix l'ordre dels apunts i inclou exercicis de diferents nivells de dificultat.\end{quote}
+
+\needspace{6\baselineskip}\section*{1. Raons d'un angle agut}
+
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{1.} Els catets d'un triangle rectangle mesuren $8$ cm i $15$ cm. Calcula'n la hipotenusa i les raons trigonomètriques dels dos angles aguts.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{2.} Calcula amb la calculadora, arrodonint a quatre decimals:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $\sin24^\circ$ & \textbf{b)} $\cos67{,}5^\circ$ \\[3pt]
+\textbf{c)} $\tan81^\circ$ & \textbf{d)} $\sin5{,}2^\circ$ \\[3pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{3.} Troba, amb la calculadora, l'angle agut $\alpha$ en cada cas. Dona'l en graus, arrodonit a dos decimals.\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $\sin\alpha=0{,}35$ & \textbf{b)} $\cos\alpha=0{,}82$ \\[3pt]
+\textbf{c)} $\tan\alpha=2{,}4$ & \textbf{d)} $\sin\alpha=\dfrac34$ \\[9pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{4.} Calcula el valor exacte de les expressions següents, sense calculadora:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $\sin30^\circ+\cos60^\circ$ & \textbf{b)} $\tan45^\circ\cdot\cos30^\circ$ \\[3pt]
+\textbf{c)} $\sin^260^\circ+\cos^260^\circ$ & \textbf{d)} $\sin^245^\circ-\tan30^\circ\cdot\tan60^\circ$ \\[3pt]
+\textbf{e)} $2\sin60^\circ\cos30^\circ-\tan^230^\circ$ & \textbf{f)} $\dfrac{\sin30^\circ}{\cos30^\circ}+\tan60^\circ$ \\[9pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{5.} Fes servir les relacions fonamentals per trobar les altres dues raons trigonomètriques de l'angle agut $\alpha$, sense calcular l'angle:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $\sin\alpha=\dfrac35$ & \textbf{b)} $\cos\alpha=\dfrac{\sqrt5}{3}$ \\[9pt]
+\textbf{c)} $\sin\alpha=0{,}28$ & \textbf{d)} $\tan\alpha=3$ \\[3pt]
+\textbf{e)} $\cos\alpha=\dfrac14$ & \textbf{f)} $\tan\alpha=\dfrac{\sqrt2}{2}$ \\[9pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{6.} Sabem que $\sin37^\circ\approx0{,}6$. Sense fer servir les tecles trigonomètriques de la calculadora, troba $\cos37^\circ$, $\tan37^\circ$, $\sin53^\circ$, $\cos53^\circ$ i $\tan53^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{7.} Demostra les identitats següents:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $(\sin\alpha+\cos\alpha)^2+(\sin\alpha-\cos\alpha)^2=2$
+\item \textbf{b)} $(1-\sin^2\alpha)(1+\tan^2\alpha)=1$
+\item \textbf{c)} $\tan\alpha+\dfrac{1}{\tan\alpha}=\dfrac{1}{\sin\alpha\cos\alpha}$
+\item \textbf{d)} $\cos^4\alpha-\sin^4\alpha=\cos^2\alpha-\sin^2\alpha$
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+
+\vspace{1mm}\hrule\vspace{3mm}
+
+\needspace{6\baselineskip}\section*{2. Raons d'un angle qualsevol}
+
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{8.} Indica a quin quadrant és cada angle i el signe del seu sinus, del seu cosinus i de la seva tangent:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $130^\circ$ & \textbf{b)} $200^\circ$ \\[3pt]
+\textbf{c)} $310^\circ$ & \textbf{d)} $-50^\circ$ \\[3pt]
+\textbf{e)} $500^\circ$ & \textbf{f)} $1000^\circ$ \\[3pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{9.} Fes les conversions següents:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} Passa a radians, en funció de $\pi$: $30^\circ$, $72^\circ$, $135^\circ$, $210^\circ$, $300^\circ$ i $480^\circ$.
+\item \textbf{b)} Passa a graus: $\dfrac{5\pi}{6}$ rad, $\dfrac{7\pi}{3}$ rad, $\dfrac{4\pi}{9}$ rad, $\dfrac{3\pi}{5}$ rad, $1{,}5$ rad i $3{,}2$ rad.
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{10.} Troba l'angle reduït (entre $0^\circ$ i $360^\circ$) de cadascun dels angles següents:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $1125^\circ$ & \textbf{b)} $1845^\circ$ \\[3pt]
+\textbf{c)} $858^\circ$ & \textbf{d)} $-120^\circ$ \\[3pt]
+\textbf{e)} $2460^\circ$ & \textbf{f)} $-750^\circ$ \\[3pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{11.} Calcula el valor exacte, sense calculadora, reduint al primer quadrant:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $\sin135^\circ$ & \textbf{b)} $\cos240^\circ$ \\[3pt]
+\textbf{c)} $\tan120^\circ$ & \textbf{d)} $\sin330^\circ$ \\[3pt]
+\textbf{e)} $\cos150^\circ$ & \textbf{f)} $\tan225^\circ$ \\[3pt]
+\textbf{g)} $\sin(-120^\circ)$ & \textbf{h)} $\cos1845^\circ$ \\[3pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{12.} Sabem que $\sin42^\circ\approx0{,}67$, $\cos42^\circ\approx0{,}74$ i $\tan42^\circ\approx0{,}90$. Troba, sense fer servir la calculadora:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $\sin138^\circ$ & \textbf{b)} $\cos222^\circ$ \\[3pt]
+\textbf{c)} $\tan318^\circ$ & \textbf{d)} $\cos48^\circ$ \\[3pt]
+\textbf{e)} $\sin(-48^\circ)$ & \textbf{f)} $\tan858^\circ$ \\[3pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{13.} Sabem que $\alpha$ és un angle del primer quadrant amb $\sin\alpha=0{,}6$ i $\cos\alpha=0{,}8$. Calcula:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $\sin(180^\circ-\alpha)$ & \textbf{b)} $\cos(180^\circ+\alpha)$ \\[3pt]
+\textbf{c)} $\tan(-\alpha)$ & \textbf{d)} $\sin(90^\circ-\alpha)$ \\[3pt]
+\textbf{e)} $\cos(90^\circ+\alpha)$ & \textbf{f)} $\tan(90^\circ-\alpha)$ \\[3pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{14.} Troba les altres dues raons trigonomètriques de l'angle $\alpha$, sense calcular l'angle:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $\cos\alpha=-0{,}6$ i $\alpha$ és del tercer quadrant.
+\item \textbf{b)} $\sin\alpha=-\dfrac23$ i $\cos\alpha<0$.
+\item \textbf{c)} $\cos\alpha=\dfrac56$ i $\tan\alpha<0$.
+\item \textbf{d)} $\tan\alpha=-2$ i $\sin\alpha>0$.
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{15.} Simplifica les expressions següents:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $\sin(180^\circ-\alpha)+\sin(180^\circ+\alpha)$
+\item \textbf{b)} $\cos(-\alpha)+\cos(180^\circ-\alpha)$
+\item \textbf{c)} $\tan(180^\circ+\alpha)-\tan(-\alpha)$
+\item \textbf{d)} $\sin(90^\circ-\alpha)\cdot\cos(-\alpha)+\sin(180^\circ-\alpha)\cdot\sin\alpha$
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{16.} Troba, amb l'ajuda de la calculadora, \textbf{tots} els angles entre $0^\circ$ i $360^\circ$ que compleixen:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $\sin\alpha=0{,}8$ & \textbf{b)} $\cos\alpha=-0{,}37$ \\[3pt]
+\textbf{c)} $\tan\alpha=1{,}38$ & \textbf{d)} $\sin\alpha=-0{,}75$ \\[3pt]
+\textbf{e)} $\cos\alpha=0{,}23$ & \textbf{f)} $\tan\alpha=-0{,}5$ \\[3pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+
+\vspace{1mm}\hrule\vspace{3mm}
+
+\needspace{6\baselineskip}\section*{3. Triangles rectangles}
+
+\par\noindent\begin{minipage}{\linewidth}
+\emph{\small En tots els triangles rectangles $ABC$ l'angle recte és a $A$: la hipotenusa és $a$ i els catets són $b$ i $c$.}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{17.} Resol els triangles rectangles següents ($\alpha=90^\circ$):\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $a=20$ cm, $\beta=40^\circ$ & \textbf{b)} $b=12$ cm, $\beta=28^\circ$ \\[3pt]
+\textbf{c)} $b=9$ cm, $c=12$ cm & \textbf{d)} $a=25$ cm, $b=7$ cm \\[3pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{18.} Per arribar a una altura de $3$ m, recolzem una escala a la paret formant un angle de $60^\circ$ amb el terra. Quina longitud ha de tenir l'escala? A quina distància de la paret n'hem de posar el peu?\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{19.} Un pal està subjecte a terra amb dos cables de $12$ m, un a cada banda, que formen un angle de $50^\circ$ amb el terra. Calcula l'altura del pal i la distància entre els dos punts de subjecció.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{20.} Calcula la projecció d'un segment de $20$ cm sobre una recta amb la qual forma un angle $\alpha$, en cada cas:\par
+
+\begin{tabular}{@{}p{.30\linewidth}p{.30\linewidth}p{.30\linewidth}@{}}
+\textbf{a)} $\alpha=20^\circ$ & \textbf{b)} $\alpha=45^\circ$ & \textbf{c)} $\alpha=80^\circ$ \\[3pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{21.} Fes servir l'altura per calcular:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} L'altura sobre el costat $c$ d'un triangle en què $a=18$ cm i $\beta=42^\circ$.
+\item \textbf{b)} L'àrea d'un paral·lelogram de costats $9$ cm i $16$ cm que formen un angle de $65^\circ$.
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{22.} En un triangle isòsceles, el costat desigual mesura $10$ cm i l'angle oposat és de $40^\circ$. Troba'n el perímetre i l'àrea.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{23.} Calcula l'apotema, el radi i l'àrea d'un octàgon regular de $5$ cm de costat.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{24.} D'un triangle $ABC$, rectangle a $A$, coneixem el catet $\overline{AC}=15$ m i l'altura sobre la hipotenusa, $\overline{AH}=12$ m. Troba els costats i els angles del triangle.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{25.} Des d'un punt $A$ veiem el punt més alt d'un edifici sota un angle de $42^\circ$. Ens n'allunyem $40$ m en línia recta i, des del punt $B$, el veiem sota un angle de $35^\circ$. Quina altura té l'edifici? A quina distància de l'edifici és el punt $A$?\par
+\end{minipage}\par\vspace{1.6mm}
+
+\vspace{1mm}\hrule\vspace{3mm}
+
+\needspace{6\baselineskip}\section*{4. Triangles qualssevol}
+
+\par\noindent\begin{minipage}{\linewidth}
+\emph{\small En tots els triangles $ABC$, el costat $a$ és l'oposat a l'angle $\alpha$, $b$ a $\beta$ i $c$ a $\gamma$.}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{26.} Aplica el \textbf{teorema del sinus} per resoldre els triangles següents:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $\alpha=55^\circ$, $\beta=40^\circ$, $c=15$ m
+\item \textbf{b)} $\beta=105^\circ$, $b=30$ m, $a=18$ m
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{27.} Aplica el \textbf{teorema del cosinus} per trobar el costat que falta:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $\alpha=48^\circ$, $b=27{,}2$ m, $c=15{,}3$ m
+\item \textbf{b)} $a=7$ m, $b=22$ m, $\gamma=40^\circ$
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{28.} Troba els angles del triangle de costats $a=11$ m, $b=28$ m i $c=35$ m.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{29.} Resol els triangles següents:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $a=100$ m, $\beta=47^\circ$, $\gamma=63^\circ$
+\item \textbf{b)} $a=17$ cm, $b=32$ cm, $\gamma=40^\circ$
+\item \textbf{c)} $a=85$ cm, $c=57$ cm, $\beta=65^\circ$
+\item \textbf{d)} $a=23$ cm, $b=14$ cm, $c=34$ cm
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{30.} Calcula l'àrea dels triangles següents:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $b=12$ cm, $c=9$ cm, $\alpha=70^\circ$
+\item \textbf{b)} $a=13$ cm, $b=14$ cm, $c=15$ cm
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{31.} D'un triangle $ABC$ coneixem $a=4$ cm i $\beta=30^\circ$. Estudia quants triangles hi ha, i troba l'angle $\alpha$, en cadascun dels casos següents:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $b=1{,}5$ cm & \textbf{b)} $b=2$ cm \\[3pt]
+\textbf{c)} $b=3$ cm & \textbf{d)} $b=4$ cm \\[3pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{32.} Resol els triangles següents, tenint en compte que pot ser que no hi hagi solució, que n'hi hagi una o que n'hi hagi dues:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $a=3$ m, $b=8$ m, $\alpha=25^\circ$
+\item \textbf{b)} $a=12{,}6$ m, $b=26{,}4$ m, $\beta=124{,}5^\circ$
+\item \textbf{c)} $a=82{,}6$ m, $b=115$ m, $\alpha=28^\circ$
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{33.} Resol aquestes dues qüestions:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} Els costats d'un paral·lelogram mesuren $18$ cm i $32$ cm i formen un angle de $52^\circ$. Calcula la longitud de les dues diagonals.
+\item \textbf{b)} Un dels costats d'un triangle mesura el doble que un altre, i l'angle que formen és de $60^\circ$. Troba els altres dos angles.
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+
+\vspace{1mm}\hrule\vspace{3mm}
+
+\needspace{6\baselineskip}\section*{5. Fórmules trigonomètriques}
+
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{34.} Calcula el valor exacte, a partir de les raons de $30^\circ$, $45^\circ$ i $60^\circ$:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $\cos75^\circ$ & \textbf{b)} $\sin105^\circ$ \\[3pt]
+\textbf{c)} $\tan15^\circ$ & \textbf{d)} $\sin22{,}5^\circ$ \\[3pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{35.} Transforma en producte i calcula el valor exacte:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $\sin75^\circ-\sin15^\circ$ & \textbf{b)} $\cos75^\circ+\cos15^\circ$ \\[3pt]
+\textbf{c)} $\cos75^\circ-\cos15^\circ$ & \textbf{d)} $\sin105^\circ+\sin15^\circ$ \\[3pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{36.} Sabem que $\cos\alpha=-\dfrac34$ i que $90^\circ<\alpha<180^\circ$. Calcula, sense trobar l'angle $\alpha$:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $\sin2\alpha$ & \textbf{b)} $\cos2\alpha$ \\[3pt]
+\textbf{c)} $\sin(\alpha+30^\circ)$ & \textbf{d)} $\cos(60^\circ-\alpha)$ \\[3pt]
+\textbf{e)} $\cos\dfrac{\alpha}{2}$ & \textbf{f)} $\tan\dfrac{\alpha}{2}$ \\[9pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{37.} Sabem que $\sin\alpha=\dfrac35$, amb $\alpha$ al primer quadrant, i que $\cos\beta=-\dfrac{5}{13}$, amb $\beta$ al segon quadrant. Calcula $\sin(\alpha+\beta)$, $\cos(\alpha-\beta)$ i $\tan(\alpha+\beta)$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{38.} Desenvolupa i simplifica les expressions següents:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $\sin(45^\circ+\alpha)-\cos(\alpha-45^\circ)$
+\item \textbf{b)} $\dfrac{\cos2\alpha}{\cos\alpha+\sin\alpha}$
+\item \textbf{c)} $\dfrac{\sin2\alpha}{1+\cos2\alpha}$
+\item \textbf{d)} $\sin\alpha\cos2\alpha-\cos\alpha\sin2\alpha$
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{39.} Demostra les identitats següents:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $(\sin\alpha+\cos\alpha)^2-(\sin\alpha-\cos\alpha)^2=2\sin2\alpha$
+\item \textbf{b)} $\cos^4\alpha-\sin^4\alpha=\cos2\alpha$
+\item \textbf{c)} $\tan\alpha+\dfrac{1}{\tan\alpha}=\dfrac{2}{\sin2\alpha}$
+\item \textbf{d)} $\dfrac{1-\cos2\alpha}{\sin2\alpha}=\tan\alpha$
+\item \textbf{e)} $\sin(\alpha+\beta)\cdot\sin(\alpha-\beta)=\sin^2\alpha-\sin^2\beta$
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{40.} Fes servir les fórmules de la suma i de l'angle doble per demostrar que\par
+
+\[
+\sin3x=3\sin x-4\sin^3x.
+\]
+\end{minipage}\par\vspace{1.6mm}
+
+\vspace{1mm}\hrule\vspace{3mm}
+
+\needspace{6\baselineskip}\section*{6. Equacions trigonomètriques}
+
+\par\noindent\begin{minipage}{\linewidth}
+\emph{\small Si no es diu res més, dona les solucions de la primera volta, $0^\circ\leq x<360^\circ$. Per obtenir-les totes, n'hi ha prou amb sumar-hi $360^\circ k$.}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{41.} Resol les equacions elementals següents i escriu-ne \textbf{totes} les solucions:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $\sin x=\dfrac{\sqrt3}{2}$ & \textbf{b)} $\cos x=\dfrac12$ \\[9pt]
+\textbf{c)} $\tan x=-1$ & \textbf{d)} $\sin x=-\dfrac{\sqrt2}{2}$ \\[9pt]
+\textbf{e)} $\cos x=-1$ & \textbf{f)} $\tan x=\dfrac{\sqrt3}{3}$ \\[9pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{42.} Resol amb l'ajuda de la calculadora:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $\sin x=0{,}3$ & \textbf{b)} $\cos x=-0{,}8$ \\[3pt]
+\textbf{c)} $\tan x=2{,}5$ & \textbf{d)} $3\sin x+1=0$ \\[3pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{43.} Resol les equacions següents, en què l'argument no és només $x$:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $\sin2x=\dfrac12$ & \textbf{b)} $\cos3x=-1$ \\[9pt]
+\textbf{c)} $\tan\dfrac{x}{2}=1$ & \textbf{d)} $\sin(x+30^\circ)=\dfrac{\sqrt2}{2}$ \\[9pt]
+\textbf{e)} $\cos(2x-60^\circ)=\dfrac12$ &  \\[9pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{44.} Resol les equacions següents, que són de segon grau en una raó trigonomètrica:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $2\sin^2x-1=0$ & \textbf{b)} $3\tan^2x-1=0$ \\[3pt]
+\textbf{c)} $2\cos^2x+\cos x-1=0$ & \textbf{d)} $\tan^2x-\tan x=0$ \\[3pt]
+\textbf{e)} $2\sin^2x-5\sin x+2=0$ & \textbf{f)} $4\cos^2x-4\cos x+1=0$ \\[3pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{45.} Fes servir la identitat fonamental per escriure cada equació amb una sola raó, i resol-la:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $2\cos^2x+\sin x=1$
+\item \textbf{b)} $2\cos^2x-\sin^2x+1=0$
+\item \textbf{c)} $\sin^2x-\cos^2x=\dfrac12$
+\item \textbf{d)} $2\sin^2x+3\cos x=0$
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{46.} Resol les equacions següents factoritzant:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $\sin^2x-\sin x=0$
+\item \textbf{b)} $2\cos^2x-\sqrt3\cos x=0$
+\item \textbf{c)} $\sin x=\tan x$
+\item \textbf{d)} $2\sin x\cos^2x-6\sin^3x=0$
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{47.} Transforma aquestes equacions en unes altres on la incògnita sigui $\tan x$, i resol-les:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $\sin x+\cos x=0$
+\item \textbf{b)} $\cos x=3\sin x$
+\item \textbf{c)} $\sin^2x-2\sqrt3\sin x\cos x+3\cos^2x=0$
+\item \textbf{d)} $\sin^2x+\sin x\cos x=0$
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{48.} Fes servir les fórmules trigonomètriques per resoldre:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $\sin2x-2\cos^2x=0$
+\item \textbf{b)} $\cos2x-3\sin x+1=0$
+\item \textbf{c)} $4\cos2x+3\cos x=1$
+\item \textbf{d)} $\sin(x+30^\circ)=2\cos x$
+\item \textbf{e)} $\sin3x-\sin x=0$
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{49.} Resol les equacions següents i \textbf{comprova} les solucions:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $\sin x-\cos x=1$
+\item \textbf{b)} $\sin x+\cos x=\sqrt2$
+\item \textbf{c)} $\sqrt3\sin x+\cos x=2$
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{50.} Resol el sistema següent, amb $x$ i $y$ entre $0^\circ$ i $90^\circ$:\par
+
+\[
+\begin{cases}
+x+y=120^\circ\\[4pt]
+\sin x-\sin y=\dfrac12
+\end{cases}
+\]
+\end{minipage}\par\vspace{1.6mm}
+
+\vspace{1mm}\hrule\vspace{3mm}
+
+\needspace{6\baselineskip}\section*{7. Funcions trigonomètriques}
+
+\par\noindent\begin{minipage}{\linewidth}
+\emph{\small En aquest bloc els angles són en \textbf{radians}. Recorda canviar el mode de la calculadora.}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{51.} Cert o fals? Justifica la resposta.\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} Un radian és un angle una mica més petit que $60^\circ$.
+\item \textbf{b)} Un angle de $180^\circ$ mesura una mica menys de $3$ radians.
+\item \textbf{c)} Les funcions $\sin x$ i $\cos x$ tenen període $2\pi$.
+\item \textbf{d)} La funció $\tan x$ té període $2\pi$.
+\item \textbf{e)} La gràfica de $\cos x$ és la de $\sin x$ desplaçada $\dfrac{\pi}{2}$ cap a l'esquerra.
+\item \textbf{f)} L'equació $\cos x=1{,}2$ té dues solucions a cada volta.
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{52.} Calcula el valor exacte de les expressions següents, sense calculadora:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $5\cos\dfrac{\pi}{2}-\cos0+2\cos\pi-\cos\dfrac{3\pi}{2}+\cos2\pi$
+\item \textbf{b)} $\sin\dfrac{\pi}{4}+\sin\dfrac{\pi}{2}+\sin\pi$
+\item \textbf{c)} $\cos\dfrac{5\pi}{3}+\tan\dfrac{4\pi}{3}-\tan\dfrac{7\pi}{6}$
+\item \textbf{d)} $\sqrt3\cos\dfrac{\pi}{6}+\sin\dfrac{\pi}{6}-\sqrt2\cos\dfrac{\pi}{4}-2\sqrt3\sin\dfrac{\pi}{3}$
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{53.} Recorda que, si l'angle es mesura en radians, la longitud d'un arc és $\ell=r\cdot\alpha$.\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} Un arc d'una circumferència de $16$ cm de radi mesura $20$ cm. Troba l'angle central corresponent, en radians i en graus.
+\item \textbf{b)} En una circumferència, a un arc de $12$ cm li correspon un angle de $2{,}5$ radians. Quin és el radi?
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{54.} Relaciona cada funció amb la seva gràfica, i indica'n l'amplitud i el període:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $y=2\sin x$ & \textbf{b)} $y=\cos2x$ \\[3pt]
+\textbf{c)} $y=2\cos x$ & \textbf{d)} $y=\sin2x$ \\[3pt]
+\end{tabular}\par
+\par\smallskip\begin{tabular}{@{}>{\centering\arraybackslash}p{.47\linewidth}>{\centering\arraybackslash}p{.47\linewidth}@{}}
+\includegraphics[width=.9\linewidth]{07_funcions-01.pdf}\par\small Gràfica I & \includegraphics[width=.9\linewidth]{07_funcions-02.pdf}\par\small Gràfica II \\[4pt]
+\end{tabular}\par
+\par\smallskip\begin{tabular}{@{}>{\centering\arraybackslash}p{.47\linewidth}>{\centering\arraybackslash}p{.47\linewidth}@{}}
+\includegraphics[width=.9\linewidth]{07_funcions-03.pdf}\par\small Gràfica III & \includegraphics[width=.9\linewidth]{07_funcions-04.pdf}\par\small Gràfica IV \\[4pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{55.} Calcula, en radians i sense calculadora:\par
+
+\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}
+\textbf{a)} $\arcsin\dfrac{\sqrt3}{2}$ & \textbf{b)} $\arccos\left(-\dfrac{\sqrt2}{2}\right)$ \\[9pt]
+\textbf{c)} $\arctan\sqrt3$ & \textbf{d)} $\arcsin(-1)$ \\[3pt]
+\textbf{e)} $\arccos0$ & \textbf{f)} $\arcsin\left(\sin\dfrac{3\pi}{4}\right)$ \\[9pt]
+\end{tabular}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{56.} Resol a l'interval $[0,2\pi)$, donant les solucions en radians:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} $2\sin x=1$
+\item \textbf{b)} $2\cos x+\sqrt3=0$
+\item \textbf{c)} $\sin2x=1$
+\item \textbf{d)} La inequació $\sin x>\dfrac12$
+\item \textbf{e)} La inequació $\cos x<-\dfrac{\sqrt3}{2}$
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+
+\vspace{1mm}\hrule\vspace{3mm}
+
+\needspace{6\baselineskip}\section*{8. Problemes}
+
+\par\noindent\begin{minipage}{\linewidth}
+\emph{\small En tots els problemes, el primer pas és fer un \textbf{dibuix} amb les dades i decidir quins triangles hi apareixen. Els primers es resolen amb triangles rectangles; a partir del 65 calen els teoremes del sinus i del cosinus.}\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{57.} Una rampa de $8$ m de longitud salva un desnivell d'$1{,}2$ m. Quin angle forma amb l'horitzontal? Quin és el seu pendent, en tant per cent?\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{58.} Un estel està subjecte amb un fil de $60$ m, ben tibat, que forma un angle de $52^\circ$ amb el terra. A quina altura vola?\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{59.} Un arbre de $12$ m fa una ombra de $7$ m. Quin angle formen els raigs del Sol amb el terra en aquell moment?\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{60.} Resol aquestes dues qüestions sobre circumferències:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} En una circumferència de $12$ cm de radi tracem una corda de $20$ cm. Quin angle central li correspon?
+\item \textbf{b)} Des d'un punt $P$ exterior a una circumferència tracem les dues tangents, que formen un angle de $40^\circ$. Si la distància de $P$ al centre és de $15$ cm, quin és el radi?
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{61.} Un far de $20$ m d'altura és dalt d'un promontori. Des d'un vaixell es veu el peu del far sota un angle de $15^\circ$ i el punt més alt sota un angle de $40^\circ$. Calcula l'altura del promontori.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{62.} Una antena està subjecta a terra amb dos cables, un a cada banda, que formen amb el terra angles de $36^\circ$ i $48^\circ$. Els punts de subjecció estan alineats amb el peu de l'antena i disten $90$ m entre si. Calcula l'altura de l'antena.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{63.} Des de la terrassa d'un edifici de $150$ m d'altura veiem, a l'altra banda del carrer, un edifici més baix. El punt més alt d'aquest edifici es veu sota un angle de depressió de $30^\circ$ (mesurat des de l'horitzontal cap avall), i el seu peu, sota un angle de depressió de $50^\circ$. Calcula l'amplada del carrer i l'altura de l'edifici més baix.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{64.} Des d'un punt $P$ observem un avió que s'acosta sota un angle de $30^\circ$. Quinze segons després, l'angle és de $55^\circ$. Si l'avió vola horitzontalment a $3000$ m d'altura, quina és la seva velocitat?\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{65.} Per construir un túnel entre dos punts $A$ i $C$ situats a banda i banda d'una muntanya, fixem un punt $B$ des del qual es veuen tots dos i mesurem $\overline{BA}=280$ m, $\overline{BC}=320$ m i l'angle $\widehat{ABC}=72^\circ$. Calcula la longitud del túnel i els angles $\widehat{A}$ i $\widehat{C}$ que en donen la direcció.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{66.} Dos vaixells surten alhora del mateix port amb rumbs que formen un angle de $40^\circ$. L'un navega a $12$ km/h i l'altre a $15$ km/h. A quina distància són l'un de l'altre al cap de dues hores?\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{67.} Dues forces de $18$ N i $30$ N actuen sobre el mateix punt i formen un angle de $45^\circ$. Calcula la intensitat de la resultant i l'angle que forma amb cadascuna de les forces.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{68.} Per calcular l'àrea d'una parcel·la en forma de quadrilàter $ABCD$, n'hem mesurat els costats, $\overline{AB}=102$ m, $\overline{BC}=119$ m, $\overline{CD}=87$ m i $\overline{DA}=98$ m, i l'angle $\widehat A=70^\circ$. Quina àrea té?\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{69.} Des de dos punts $A$ i $B$ d'una vora d'un riu, separats $100$ m, veiem dos arbres $C$ i $D$ a l'altra vora. Hem mesurat els angles $\widehat{CAB}=82^\circ$, $\widehat{CBA}=25^\circ$, $\widehat{DAB}=40^\circ$ i $\widehat{DBA}=32^\circ$. Calcula la distància entre els dos arbres.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{70.} Volem mesurar l'altura d'una antena el peu de la qual és inaccessible. Ens situem en un punt $P$, exactament a l'oest de l'antena, i en veiem el punt més alt sota un angle de $60^\circ$. Caminem $25$ m cap al sud i, des del punt $Q$, l'angle és de $30^\circ$. Troba l'altura de l'antena.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{71.} Els costats d'un triangle $ABC$ són $a=10$ cm, $b=14$ cm i $c=7$ cm. Troba la longitud de la mitjana que surt del vèrtex $B$ (el segment que uneix $B$ amb el punt mitjà del costat oposat).\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{72.} Una parcel·la té forma de triangle $ABC$. Dos dels costats fan $\overline{AB}=80$ m i $\overline{AC}=65$ m, i formen un angle de $72^\circ$. Fes-ne un dibuix i respon:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} Quants metres de tanca calen per envoltar-la?
+\item \textbf{b)} Quina àrea té?
+\item \textbf{c)} Volem obrir un camí recte des de $C$ fins a la tanca $AB$, perpendicular a aquesta tanca. Quina longitud tindrà el camí? A quina distància del vèrtex $A$ arribarà?
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{73.} La figura mostra la secció d'una teulada a dues aigües. Els cabirons fan $6$ m i $8$ m, i la base, $12$ m.\par
+
+\par\smallskip{\centering\includegraphics[width=247.5pt]{08_problemes-01.pdf}\par}\smallskip
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} Quin angle forma cada vessant amb l'horitzontal?
+\item \textbf{b)} A quina altura $h$ és el carener $C$ respecte de la base?
+\item \textbf{c)} Quina superfície té el frontal triangular?
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{74.} Un jugador de futbol és a $20$ m d'un pal de la porteria i a $24$ m de l'altre. La porteria fa $7{,}32$ m d'amplada. Fes-ne un dibuix i respon:\par
+
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} Sota quin angle veu el jugador la porteria (angle de tir)?
+\item \textbf{b)} A quina distància és de la línia de gol?
+\item \textbf{c)} És situat davant de la porteria o desplaçat cap a un costat? Quant?
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{75.} Un pal vertical està clavat a la vora d'una carretera que fa pujada amb una inclinació de $12^\circ$. Quan el sol té una elevació de $50^\circ$, l'ombra del pal cau pendent avall i fa $6$ m.\par
+
+\par\smallskip{\centering\includegraphics[width=191.2pt]{08_problemes-02.pdf}\par}\smallskip
+\begin{itemize}[leftmargin=0pt,itemsep=6pt,topsep=4pt,parsep=0pt,label={}]
+\item \textbf{a)} Quina altura $h$ té el pal?
+\item \textbf{b)} Quina distància hi ha del capdamunt del pal a l'extrem de l'ombra?
+\end{itemize}
+\end{minipage}\par\vspace{1.6mm}
+\ifsolucions
+\clearpage
+\section*{Solucions}
+\small\begin{multicols}{2}
+
+\textbf{Bloc 1.}\par
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{1.} Hipotenusa $17$ cm; $\sin\alpha=\cos\beta=\dfrac{8}{17}$, $\cos\alpha=\sin\beta=\dfrac{15}{17}$, $\tan\alpha=\dfrac{8}{15}$, $\tan\beta=\dfrac{15}{8}$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{2.} a) $0{,}4067$ · b) $0{,}3827$ · c) $6{,}3138$ · d) $0{,}0906$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{3.} a) $20{,}49^\circ$ · b) $34{,}92^\circ$ · c) $67{,}38^\circ$ · d) $48{,}59^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{4.} a) $1$ · b) $\dfrac{\sqrt3}{2}$ · c) $1$ · d) $-\dfrac12$ · e) $\dfrac76$ · f) $\dfrac{4\sqrt3}{3}$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{5.} a) $\cos\alpha=\dfrac45$, $\tan\alpha=\dfrac34$ · b) $\sin\alpha=\dfrac23$, $\tan\alpha=\dfrac{2\sqrt5}{5}$ · c) $\cos\alpha=0{,}96$, $\tan\alpha=\dfrac{7}{24}\approx0{,}2917$ · d) $\cos\alpha=\dfrac{\sqrt{10}}{10}$, $\sin\alpha=\dfrac{3\sqrt{10}}{10}$ · e) $\sin\alpha=\dfrac{\sqrt{15}}{4}$, $\tan\alpha=\sqrt{15}$ · f) $\cos\alpha=\dfrac{\sqrt6}{3}$, $\sin\alpha=\dfrac{\sqrt3}{3}$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{6.} $\cos37^\circ\approx0{,}8$, $\tan37^\circ\approx0{,}75$, $\sin53^\circ\approx0{,}8$, $\cos53^\circ\approx0{,}6$, $\tan53^\circ\approx1{,}33$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{7.} Són demostracions: les trobaràs pas a pas al web.\par
+\end{minipage}\par\vspace{1.6mm}
+
+\textbf{Bloc 2.}\par
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{8.} Signes de $\sin$, $\cos$ i $\tan$: a) II; $+,-,-$ · b) III; $-,-,+$ · c) IV; $-,+,-$ · d) IV ($310^\circ$); $-,+,-$ · e) II ($140^\circ$); $+,-,-$ · f) IV ($280^\circ$); $-,+,-$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{9.} a) $\dfrac{\pi}{6}$, $\dfrac{2\pi}{5}$, $\dfrac{3\pi}{4}$, $\dfrac{7\pi}{6}$, $\dfrac{5\pi}{3}$, $\dfrac{8\pi}{3}$ rad · b) $150^\circ$, $420^\circ$, $80^\circ$, $108^\circ$, $85{,}94^\circ$, $183{,}35^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{10.} a) $45^\circ$ · b) $45^\circ$ · c) $138^\circ$ · d) $240^\circ$ · e) $300^\circ$ · f) $330^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{11.} a) $\dfrac{\sqrt2}{2}$ · b) $-\dfrac12$ · c) $-\sqrt3$ · d) $-\dfrac12$ · e) $-\dfrac{\sqrt3}{2}$ · f) $1$ · g) $-\dfrac{\sqrt3}{2}$ · h) $\dfrac{\sqrt2}{2}$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{12.} a) $0{,}67$ · b) $-0{,}74$ · c) $-0{,}90$ · d) $0{,}67$ · e) $-0{,}74$ · f) $-0{,}90$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{13.} a) $0{,}6$ · b) $-0{,}8$ · c) $-0{,}75$ · d) $0{,}8$ · e) $-0{,}6$ · f) $\dfrac43$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{14.} a) $\sin\alpha=-0{,}8$, $\tan\alpha=\dfrac43$ · b) $\cos\alpha=-\dfrac{\sqrt5}{3}$, $\tan\alpha=\dfrac{2\sqrt5}{5}$ · c) $\sin\alpha=-\dfrac{\sqrt{11}}{6}$, $\tan\alpha=-\dfrac{\sqrt{11}}{5}$ · d) $\cos\alpha=-\dfrac{\sqrt5}{5}$, $\sin\alpha=\dfrac{2\sqrt5}{5}$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{15.} a) $0$ · b) $0$ · c) $2\tan\alpha$ · d) $1$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{16.} a) $53{,}13^\circ$ i $126{,}87^\circ$ · b) $111{,}72^\circ$ i $248{,}28^\circ$ · c) $54{,}07^\circ$ i $234{,}07^\circ$ · d) $228{,}59^\circ$ i $311{,}41^\circ$ · e) $76{,}70^\circ$ i $283{,}30^\circ$ · f) $153{,}43^\circ$ i $333{,}43^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+
+\textbf{Bloc 3.}\par
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{17.} a) $\gamma=50^\circ$, $b\approx12{,}86$ cm, $c\approx15{,}32$ cm · b) $\gamma=62^\circ$, $a\approx25{,}56$ cm, $c\approx22{,}57$ cm · c) $a=15$ cm, $\beta\approx36{,}87^\circ$, $\gamma\approx53{,}13^\circ$ · d) $c=24$ cm, $\beta\approx16{,}26^\circ$, $\gamma\approx73{,}74^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{18.} L'escala fa $2\sqrt3\approx3{,}46$ m i el peu és a $\sqrt3\approx1{,}73$ m de la paret.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{19.} El pal fa $\approx9{,}19$ m; els punts de subjecció estan separats $\approx15{,}43$ m.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{20.} a) $\approx18{,}79$ cm · b) $10\sqrt2\approx14{,}14$ cm · c) $\approx3{,}47$ cm.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{21.} a) $h\approx12{,}04$ cm · b) $S\approx130{,}51\ \text{cm}^2$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{22.} $P\approx39{,}24$ cm; $S\approx68{,}69\ \text{cm}^2$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{23.} Apotema $\approx6{,}04$ cm; radi $\approx6{,}53$ cm; àrea $\approx120{,}71\ \text{cm}^2$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{24.} $a=25$ m, $b=15$ m, $c=20$ m; $\beta\approx36{,}87^\circ$, $\gamma\approx53{,}13^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{25.} L'edifici fa $\approx126$ m i el punt $A$ n'és a $\approx140$ m.\par
+\end{minipage}\par\vspace{1.6mm}
+
+\textbf{Bloc 4.}\par
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{26.} a) $\gamma=85^\circ$, $a\approx12{,}33$ m, $b\approx9{,}68$ m · b) $\alpha\approx35{,}42^\circ$, $\gamma\approx39{,}58^\circ$, $c\approx19{,}79$ m.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{27.} a) $a\approx20{,}42$ m · b) $c\approx17{,}24$ m.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{28.} $\alpha\approx15{,}58^\circ$, $\beta\approx43{,}12^\circ$, $\gamma\approx121{,}30^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{29.} a) $\alpha=70^\circ$, $b\approx77{,}83$ m, $c\approx94{,}82$ m · b) $c\approx21{,}90$ cm, $\alpha\approx29{,}93^\circ$, $\beta\approx110{,}07^\circ$ · c) $b\approx79{,}87$ cm, $\gamma\approx40{,}30^\circ$, $\alpha\approx74{,}70^\circ$ · d) $\alpha\approx30{,}17^\circ$, $\beta\approx17{,}82^\circ$, $\gamma\approx132{,}01^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{30.} a) $\approx50{,}74\ \text{cm}^2$ · b) $84\ \text{cm}^2$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{31.} a) Cap triangle · b) Un de sol, rectangle: $\alpha=90^\circ$ · c) Dos: $\alpha\approx41{,}81^\circ$ o $\alpha\approx138{,}19^\circ$ · d) Un de sol: $\alpha=30^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{32.} a) Cap triangle · b) Un de sol: $\alpha\approx23{,}16^\circ$, $\gamma\approx32{,}34^\circ$, $c\approx17{,}14$ m · c) Dos: $\beta\approx40{,}82^\circ$, $\gamma\approx111{,}18^\circ$, $c\approx164{,}05$ m, o bé $\beta\approx139{,}18^\circ$, $\gamma\approx12{,}82^\circ$, $c\approx39{,}03$ m.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{33.} a) $\approx25{,}27$ cm i $\approx45{,}36$ cm · b) $30^\circ$ i $90^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+
+\textbf{Bloc 5.}\par
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{34.} a) $\dfrac{\sqrt6-\sqrt2}{4}$ · b) $\dfrac{\sqrt6+\sqrt2}{4}$ · c) $2-\sqrt3$ · d) $\dfrac{\sqrt{2-\sqrt2}}{2}$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{35.} a) $\dfrac{\sqrt2}{2}$ · b) $\dfrac{\sqrt6}{2}$ · c) $-\dfrac{\sqrt2}{2}$ · d) $\dfrac{\sqrt6}{2}$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{36.} a) $-\dfrac{3\sqrt7}{8}$ · b) $\dfrac18$ · c) $\dfrac{\sqrt{21}-3}{8}$ · d) $\dfrac{\sqrt{21}-3}{8}$ · e) $\dfrac{\sqrt2}{4}$ · f) $\sqrt7$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{37.} $\sin(\alpha+\beta)=\dfrac{33}{65}$, $\cos(\alpha-\beta)=\dfrac{16}{65}$, $\tan(\alpha+\beta)=-\dfrac{33}{56}$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{38.} a) $0$ · b) $\cos\alpha-\sin\alpha$ · c) $\tan\alpha$ · d) $-\sin\alpha$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{39.} Són demostracions: les trobaràs pas a pas al web.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{40.} És una demostració: la trobaràs pas a pas al web.\par
+\end{minipage}\par\vspace{1.6mm}
+
+\textbf{Bloc 6.}\par
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{41.} a) $60^\circ+360^\circ k$, $120^\circ+360^\circ k$ · b) $60^\circ+360^\circ k$, $300^\circ+360^\circ k$ · c) $135^\circ+180^\circ k$ · d) $225^\circ+360^\circ k$, $315^\circ+360^\circ k$ · e) $180^\circ+360^\circ k$ · f) $30^\circ+180^\circ k$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{42.} a) $17{,}46^\circ$, $162{,}54^\circ$ · b) $143{,}13^\circ$, $216{,}87^\circ$ · c) $68{,}20^\circ$, $248{,}20^\circ$ · d) $199{,}47^\circ$, $340{,}53^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{43.} a) $15^\circ$, $75^\circ$, $195^\circ$, $255^\circ$ · b) $60^\circ$, $180^\circ$, $300^\circ$ · c) $90^\circ$ · d) $15^\circ$, $105^\circ$ · e) $0^\circ$, $60^\circ$, $180^\circ$, $240^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{44.} a) $45^\circ$, $135^\circ$, $225^\circ$, $315^\circ$ · b) $30^\circ$, $150^\circ$, $210^\circ$, $330^\circ$ · c) $60^\circ$, $180^\circ$, $300^\circ$ · d) $0^\circ$, $45^\circ$, $180^\circ$, $225^\circ$ · e) $30^\circ$, $150^\circ$ · f) $60^\circ$, $300^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{45.} a) $90^\circ$, $210^\circ$, $330^\circ$ · b) $90^\circ$, $270^\circ$ · c) $60^\circ$, $120^\circ$, $240^\circ$, $300^\circ$ · d) $120^\circ$, $240^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{46.} a) $0^\circ$, $90^\circ$, $180^\circ$ · b) $30^\circ$, $90^\circ$, $270^\circ$, $330^\circ$ · c) $0^\circ$, $180^\circ$ · d) $0^\circ$, $30^\circ$, $150^\circ$, $180^\circ$, $210^\circ$, $330^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{47.} a) $135^\circ$, $315^\circ$ · b) $18{,}43^\circ$, $198{,}43^\circ$ · c) $60^\circ$, $240^\circ$ · d) $0^\circ$, $135^\circ$, $180^\circ$, $315^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{48.} a) $45^\circ$, $90^\circ$, $225^\circ$, $270^\circ$ · b) $30^\circ$, $150^\circ$ · c) $51{,}32^\circ$, $180^\circ$, $308{,}68^\circ$ · d) $60^\circ$, $240^\circ$ · e) $0^\circ$, $45^\circ$, $135^\circ$, $180^\circ$, $225^\circ$, $315^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{49.} a) $90^\circ$, $180^\circ$ · b) $45^\circ$ · c) $60^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{50.} $x=90^\circ$, $y=30^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+
+\textbf{Bloc 7.}\par
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{51.} a) Cert · b) Fals ($180^\circ=\pi\approx3{,}14$ rad) · c) Cert · d) Fals (el període és $\pi$) · e) Cert · f) Fals (no té cap solució).\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{52.} a) $-2$ · b) $\dfrac{2+\sqrt2}{2}$ · c) $\dfrac12+\dfrac{2\sqrt3}{3}$ · d) $-2$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{53.} a) $1{,}25$ rad $\approx71{,}62^\circ$ · b) $4{,}8$ cm.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{54.} a) III; amplitud $2$, període $2\pi$ · b) IV; amplitud $1$, període $\pi$ · c) II; amplitud $2$, període $2\pi$ · d) I; amplitud $1$, període $\pi$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{55.} a) $\dfrac{\pi}{3}$ · b) $\dfrac{3\pi}{4}$ · c) $\dfrac{\pi}{3}$ · d) $-\dfrac{\pi}{2}$ · e) $\dfrac{\pi}{2}$ · f) $\dfrac{\pi}{4}$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{56.} a) $\dfrac{\pi}{6}$, $\dfrac{5\pi}{6}$ · b) $\dfrac{5\pi}{6}$, $\dfrac{7\pi}{6}$ · c) $\dfrac{\pi}{4}$, $\dfrac{5\pi}{4}$ · d) $\left(\dfrac{\pi}{6},\dfrac{5\pi}{6}\right)$ · e) $\left(\dfrac{5\pi}{6},\dfrac{7\pi}{6}\right)$.\par
+\end{minipage}\par\vspace{1.6mm}
+
+\textbf{Bloc 8.}\par
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{57.} Angle $\approx8{,}63^\circ$; pendent $\approx15{,}2\,\%$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{58.} $\approx47{,}3$ m.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{59.} $\approx59{,}7^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{60.} a) $\approx112{,}89^\circ$ · b) $r\approx5{,}13$ cm.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{61.} $\approx9{,}4$ m.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{62.} $\approx39{,}5$ m.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{63.} El carrer fa $\approx125{,}9$ m i l'edifici baix, $\approx77{,}3$ m.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{64.} $\approx206{,}4$ m/s $\approx743$ km/h.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{65.} El túnel fa $\approx354$ m; $\widehat A\approx59{,}2^\circ$, $\widehat C\approx48{,}8^\circ$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{66.} $\approx19{,}3$ km.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{67.} $R\approx44{,}6$ N; forma $\approx28{,}4^\circ$ amb la força de $18$ N i $\approx16{,}6^\circ$ amb la de $30$ N.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{68.} $\approx9410\ \text{m}^2$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{69.} $\approx37{,}4$ m.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{70.} $h\approx15{,}31$ m.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{71.} $\approx5{,}05$ cm.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{72.} a) $\approx231{,}09$ m · b) $\approx2472{,}75\ \text{m}^2$ · c) El camí fa $\approx61{,}82$ m i arriba a $\approx20{,}09$ m d'$A$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{73.} a) $\approx36{,}34^\circ$ i $\approx26{,}38^\circ$ · b) $h\approx3{,}56$ m · c) $\approx21{,}33\ \text{m}^2$.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{74.} a) $\approx16{,}09^\circ$ · b) $\approx18{,}17$ m · c) Desplaçat: és $\approx8{,}36$ m per fora del pal.\par
+\end{minipage}\par\vspace{1.6mm}
+\par\noindent\begin{minipage}{\linewidth}
+\textbf{75.} a) $h\approx5{,}75$ m · b) $\approx9{,}13$ m.\par
+\end{minipage}\par\vspace{1.6mm}
+\end{multicols}
+\fi
+\end{document}

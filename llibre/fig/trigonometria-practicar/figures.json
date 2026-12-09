@@ -1,0 +1,72 @@
+{
+ "01_raons_agut": [],
+ "02_angle_qualsevol": [],
+ "03_triangles_rectangles": [],
+ "04_triangles_qualssevol": [],
+ "05_formules": [],
+ "06_equacions": [],
+ "07_funcions": [
+  {
+   "n": 1,
+   "file": "07_funcions-01.pdf",
+   "cls": "trig-graph",
+   "mode": "",
+   "anchor": "exercici-54",
+   "interactiu": false,
+   "w": 446,
+   "h": 311
+  },
+  {
+   "n": 2,
+   "file": "07_funcions-02.pdf",
+   "cls": "trig-graph",
+   "mode": "",
+   "anchor": "exercici-54",
+   "interactiu": false,
+   "w": 446,
+   "h": 311
+  },
+  {
+   "n": 3,
+   "file": "07_funcions-03.pdf",
+   "cls": "trig-graph",
+   "mode": "",
+   "anchor": "exercici-54",
+   "interactiu": false,
+   "w": 446,
+   "h": 311
+  },
+  {
+   "n": 4,
+   "file": "07_funcions-04.pdf",
+   "cls": "trig-graph",
+   "mode": "",
+   "anchor": "exercici-54",
+   "interactiu": false,
+   "w": 446,
+   "h": 311
+  }
+ ],
+ "08_problemes": [
+  {
+   "n": 1,
+   "file": "08_problemes-01.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "exercici-73",
+   "interactiu": false,
+   "w": 440,
+   "h": 212
+  },
+  {
+   "n": 2,
+   "file": "08_problemes-02.pdf",
+   "cls": "trig-fig",
+   "mode": "",
+   "anchor": "exercici-75",
+   "interactiu": false,
+   "w": 340,
+   "h": 318
+  }
+ ]
+}

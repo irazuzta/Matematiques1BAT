@@ -1,8 +1,8 @@
 # Fórmules trigonomètriques
 
-Exercicis 38–44. Intenta resoldre cada exercici abans de desplegar-ne la solució pas a pas. Pots tenir al davant la [taula de fórmules](../05_formules_equacions.md#taula-resum).
+Exercicis 34–40. Intenta resoldre cada exercici abans de desplegar-ne la solució pas a pas. Pots tenir al davant la [taula de fórmules](../05_formules_equacions.md#taula-resum).
 
-### Exercici 38
+### Exercici 34
 
 Calcula el valor exacte, a partir de les raons de $30^\circ$, $45^\circ$ i $60^\circ$:
 
@@ -58,7 +58,7 @@ Calcula el valor exacte, a partir de les raons de $30^\circ$, $45^\circ$ i $60^\
     \end{aligned}
     $$
 
-### Exercici 39
+### Exercici 35
 
 Transforma en producte i calcula el valor exacte:
 
@@ -79,7 +79,7 @@ Transforma en producte i calcula el valor exacte:
 
     **d)** Ara $\dfrac{A+B}{2}=60^\circ$ i $\dfrac{A-B}{2}=45^\circ$: $\sin105^\circ+\sin15^\circ=2\sin60^\circ\cos45^\circ=2\cdot\dfrac{\sqrt3}{2}\cdot\dfrac{\sqrt2}{2}=\dfrac{\sqrt6}{2}$
 
-### Exercici 40
+### Exercici 36
 
 Sabem que $\cos\alpha=-\dfrac34$ i que $90^\circ<\alpha<180^\circ$. Calcula, sense trobar l'angle $\alpha$:
 
@@ -113,7 +113,7 @@ Sabem que $\cos\alpha=-\dfrac34$ i que $90^\circ<\alpha<180^\circ$. Calcula, sen
 
     $$\tan\frac{\alpha}{2}=\sqrt{\frac{1-\cos\alpha}{1+\cos\alpha}}=\sqrt{\frac{7/4}{1/4}}=\sqrt7$$
 
-### Exercici 41
+### Exercici 37
 
 Sabem que $\sin\alpha=\dfrac35$, amb $\alpha$ al primer quadrant, i que $\cos\beta=-\dfrac{5}{13}$, amb $\beta$ al segon quadrant. Calcula $\sin(\alpha+\beta)$, $\cos(\alpha-\beta)$ i $\tan(\alpha+\beta)$.
 
@@ -156,7 +156,7 @@ Sabem que $\sin\alpha=\dfrac35$, amb $\alpha$ al primer quadrant, i que $\cos\be
     \end{gathered}
     $$
 
-### Exercici 42
+### Exercici 38
 
 Desenvolupa i simplifica les expressions següents:
 
@@ -200,7 +200,7 @@ Desenvolupa i simplifica les expressions següents:
     \end{aligned}
     $$
 
-### Exercici 43
+### Exercici 39
 
 Demostra les identitats següents:
 
@@ -266,7 +266,7 @@ Demostra les identitats següents:
     \end{aligned}
     $$
 
-### Exercici 44
+### Exercici 40
 
 Fes servir les fórmules de la suma i de l'angle doble per demostrar que
 

@@ -1,10 +1,10 @@
 # Problemes
 
-Exercicis 61–75. Intenta resoldre cada problema abans de desplegar-ne la solució pas a pas.
+Exercicis 57–75. Intenta resoldre cada problema abans de desplegar-ne la solució pas a pas.
 
 > En tots els problemes, el primer pas és fer un **dibuix** amb les dades i decidir quins triangles hi apareixen. Els primers es resolen amb triangles rectangles; a partir del 65 calen els teoremes del sinus i del cosinus.
 
-### Exercici 61
+### Exercici 57
 
 Una rampa de $8$ m de longitud salva un desnivell d'$1{,}2$ m. Quin angle forma amb l'horitzontal? Quin és el seu pendent, en tant per cent?
 
@@ -20,7 +20,7 @@ Una rampa de $8$ m de longitud salva un desnivell d'$1{,}2$ m. Quin angle forma 
 
     **Resposta:** l'angle és de $8{,}63^\circ$ i el pendent, del $15{,}2\,\%$.
 
-### Exercici 62
+### Exercici 58
 
 Un estel està subjecte amb un fil de $60$ m, ben tibat, que forma un angle de $52^\circ$ amb el terra. A quina altura vola?
 
@@ -32,7 +32,7 @@ Un estel està subjecte amb un fil de $60$ m, ben tibat, que forma un angle de $
 
     **Resposta:** vola a uns $47{,}3$ m.
 
-### Exercici 63
+### Exercici 59
 
 Un arbre de $12$ m fa una ombra de $7$ m. Quin angle formen els raigs del Sol amb el terra en aquell moment?
 
@@ -44,7 +44,7 @@ Un arbre de $12$ m fa una ombra de $7$ m. Quin angle formen els raigs del Sol am
 
     **Resposta:** uns $59{,}7^\circ$.
 
-### Exercici 64
+### Exercici 60
 
 Resol aquestes dues qüestions sobre circumferències:
 
@@ -61,7 +61,7 @@ Resol aquestes dues qüestions sobre circumferències:
 
     $$r=15\sin20^\circ\approx5{,}13\ \text{cm}.$$
 
-### Exercici 65
+### Exercici 61
 
 Un far de $20$ m d'altura és dalt d'un promontori. Des d'un vaixell es veu el peu del far sota un angle de $15^\circ$ i el punt més alt sota un angle de $40^\circ$. Calcula l'altura del promontori.
 
@@ -95,7 +95,7 @@ Un far de $20$ m d'altura és dalt d'un promontori. Des d'un vaixell es veu el p
 
     **Resposta:** el promontori fa uns $9{,}4$ m.
 
-### Exercici 66
+### Exercici 62
 
 Una antena està subjecta a terra amb dos cables, un a cada banda, que formen amb el terra angles de $36^\circ$ i $48^\circ$. Els punts de subjecció estan alineats amb el peu de l'antena i disten $90$ m entre si. Calcula l'altura de l'antena.
 
@@ -121,7 +121,7 @@ Una antena està subjecta a terra amb dos cables, un a cada banda, que formen am
 
     **Resposta:** l'antena fa uns $39{,}5$ m.
 
-### Exercici 67
+### Exercici 63
 
 Des de la terrassa d'un edifici de $150$ m d'altura veiem, a l'altra banda del carrer, un edifici més baix. El punt més alt d'aquest edifici es veu sota un angle de depressió de $30^\circ$ (mesurat des de l'horitzontal cap avall), i el seu peu, sota un angle de depressió de $50^\circ$. Calcula l'amplada del carrer i l'altura de l'edifici més baix.
 
@@ -144,7 +144,7 @@ Des de la terrassa d'un edifici de $150$ m d'altura veiem, a l'altra banda del c
 
     **Resposta:** el carrer fa uns $125{,}9$ m d'amplada i l'edifici baix, uns $77{,}3$ m.
 
-### Exercici 68
+### Exercici 64
 
 Des d'un punt $P$ observem un avió que s'acosta sota un angle de $30^\circ$. Quinze segons després, l'angle és de $55^\circ$. Si l'avió vola horitzontalment a $3000$ m d'altura, quina és la seva velocitat?
 
@@ -170,7 +170,7 @@ Des d'un punt $P$ observem un avió que s'acosta sota un angle de $30^\circ$. Qu
 
     **Resposta:** uns $743$ km/h.
 
-### Exercici 69
+### Exercici 65
 
 Per construir un túnel entre dos punts $A$ i $C$ situats a banda i banda d'una muntanya, fixem un punt $B$ des del qual es veuen tots dos i mesurem $\overline{BA}=280$ m, $\overline{BC}=320$ m i l'angle $\widehat{ABC}=72^\circ$. Calcula la longitud del túnel i els angles $\widehat{A}$ i $\widehat{C}$ que en donen la direcció.
 
@@ -200,7 +200,7 @@ Per construir un túnel entre dos punts $A$ i $C$ situats a banda i banda d'una 
 
     **Resposta:** el túnel farà uns $354$ m; $\widehat A\approx59{,}2^\circ$ i $\widehat C\approx48{,}8^\circ$.
 
-### Exercici 70
+### Exercici 66
 
 Dos vaixells surten alhora del mateix port amb rumbs que formen un angle de $40^\circ$. L'un navega a $12$ km/h i l'altre a $15$ km/h. A quina distància són l'un de l'altre al cap de dues hores?
 
@@ -217,7 +217,7 @@ Dos vaixells surten alhora del mateix port amb rumbs que formen un angle de $40^
 
     **Resposta:** uns $19{,}3$ km.
 
-### Exercici 71
+### Exercici 67
 
 Dues forces de $18$ N i $30$ N actuen sobre el mateix punt i formen un angle de $45^\circ$. Calcula la intensitat de la resultant i l'angle que forma amb cadascuna de les forces.
 
@@ -243,7 +243,7 @@ Dues forces de $18$ N i $30$ N actuen sobre el mateix punt i formen un angle de 
 
     **Resposta:** la resultant és de $44{,}6$ N i forma $28{,}4^\circ$ amb la força de $18$ N i $16{,}6^\circ$ amb la de $30$ N.
 
-### Exercici 72
+### Exercici 68
 
 Per calcular l'àrea d'una parcel·la en forma de quadrilàter $ABCD$, n'hem mesurat els costats, $\overline{AB}=102$ m, $\overline{BC}=119$ m, $\overline{CD}=87$ m i $\overline{DA}=98$ m, i l'angle $\widehat A=70^\circ$. Quina àrea té?
 
@@ -270,7 +270,7 @@ Per calcular l'àrea d'una parcel·la en forma de quadrilàter $ABCD$, n'hem mes
 
     **Resposta:** $S=S_1+S_2\approx9410$ m².
 
-### Exercici 73
+### Exercici 69
 
 Des de dos punts $A$ i $B$ d'una vora d'un riu, separats $100$ m, veiem dos arbres $C$ i $D$ a l'altra vora. Hem mesurat els angles $\widehat{CAB}=82^\circ$, $\widehat{CBA}=25^\circ$, $\widehat{DAB}=40^\circ$ i $\widehat{DBA}=32^\circ$. Calcula la distància entre els dos arbres.
 
@@ -305,7 +305,7 @@ Des de dos punts $A$ i $B$ d'una vora d'un riu, separats $100$ m, veiem dos arbr
 
     **Resposta:** els arbres estan separats uns $37{,}4$ m.
 
-### Exercici 74
+### Exercici 70
 
 Volem mesurar l'altura d'una antena el peu de la qual és inaccessible. Ens situem en un punt $P$, exactament a l'oest de l'antena, i en veiem el punt més alt sota un angle de $60^\circ$. Caminem $25$ m cap al sud i, des del punt $Q$, l'angle és de $30^\circ$. Troba l'altura de l'antena.
 
@@ -333,7 +333,7 @@ Volem mesurar l'altura d'una antena el peu de la qual és inaccessible. Ens situ
 
     **Resposta:** $h\approx15{,}31$ m.
 
-### Exercici 75
+### Exercici 71
 
 Els costats d'un triangle $ABC$ són $a=10$ cm, $b=14$ cm i $c=7$ cm. Troba la longitud de la mitjana que surt del vèrtex $B$ (el segment que uneix $B$ amb el punt mitjà del costat oposat).
 
@@ -356,3 +356,155 @@ Els costats d'un triangle $ABC$ són $a=10$ cm, $b=14$ cm i $c=7$ cm. Troba la l
     $$
 
     **Resposta:** la mitjana fa uns $5{,}05$ cm.
+
+### Exercici 72
+
+Una parcel·la té forma de triangle $ABC$. Dos dels costats fan $\overline{AB}=80$ m i $\overline{AC}=65$ m, i formen un angle de $72^\circ$. Fes-ne un dibuix i respon:
+
+- **a)** Quants metres de tanca calen per envoltar-la?
+- **b)** Quina àrea té?
+- **c)** Volem obrir un camí recte des de $C$ fins a la tanca $AB$, perpendicular a aquesta tanca. Quina longitud tindrà el camí? A quina distància del vèrtex $A$ arribarà?
+
+??? note "Mostra la solució"
+
+    <div class="trig-fig" data-fig="parcela" markdown="1"></div>
+
+    **a)** Ens falta el costat $a=\overline{BC}$, oposat a l'angle de $72^\circ$. Pel teorema del cosinus:
+
+    $$
+    \begin{gathered}
+    a^2=80^2+65^2-2\cdot80\cdot65\cdot\cos72^\circ\approx7411{,}2\\[5pt]
+    \Longrightarrow\ a\approx86{,}09\ \text{m}.
+    \end{gathered}
+    $$
+
+    Calen $80+65+86{,}09\approx231{,}09$ m de tanca.
+
+    **b)** Coneixem dos costats i l'angle que formen:
+
+    $$\text{Àrea}=\frac12\cdot80\cdot65\cdot\sin72^\circ\approx2472{,}75\ \text{m}^2.$$
+
+    **c)** El camí és l'altura $h=\overline{CH}$. En el triangle rectangle $AHC$, la hipotenusa és $\overline{AC}=65$ m:
+
+    $$
+    \begin{gathered}
+    h=65\sin72^\circ\approx61{,}82\ \text{m},\\[6pt]
+    x=\overline{AH}=65\cos72^\circ\approx20{,}09\ \text{m}.
+    \end{gathered}
+    $$
+
+    El camí fa $61{,}82$ m i arriba a la tanca a $20{,}09$ m d'$A$. Comprovació: $\tfrac12\cdot80\cdot61{,}82\approx2472{,}8\ \text{m}^2$, la mateixa àrea que a l'apartat **b)**.
+
+### Exercici 73
+
+La figura mostra la secció d'una teulada a dues aigües. Els cabirons fan $6$ m i $8$ m, i la base, $12$ m.
+
+<div class="trig-fig" data-fig="teulada" markdown="1"></div>
+
+- **a)** Quin angle forma cada vessant amb l'horitzontal?
+- **b)** A quina altura $h$ és el carener $C$ respecte de la base?
+- **c)** Quina superfície té el frontal triangular?
+
+??? note "Mostra la solució"
+
+    **a)** Coneixem els tres costats: fem servir el teorema del cosinus per a cada angle.
+
+    $$
+    \begin{gathered}
+    \cos\alpha=\frac{6^2+12^2-8^2}{2\cdot6\cdot12}=\frac{116}{144}\approx0{,}8056\\[5pt]
+    \Longrightarrow\ \alpha\approx36{,}34^\circ
+    \end{gathered}
+    $$
+
+    $$
+    \begin{gathered}
+    \cos\beta=\frac{8^2+12^2-6^2}{2\cdot8\cdot12}=\frac{172}{192}\approx0{,}8958\\[5pt]
+    \Longrightarrow\ \beta\approx26{,}38^\circ
+    \end{gathered}
+    $$
+
+    El vessant curt forma $36{,}34^\circ$ amb l'horitzontal i el llarg, $26{,}38^\circ$. L'angle del carener és $180^\circ-36{,}34^\circ-26{,}38^\circ=117{,}28^\circ$.
+
+    **b)** L'altura és el catet oposat a $\alpha$ en el triangle rectangle de l'esquerra:
+
+    $$h=6\sin36{,}34^\circ\approx3{,}56\ \text{m}.$$
+
+    Comprovació amb el triangle de la dreta: $8\sin26{,}38^\circ\approx3{,}56$ m.
+
+    **c)** $\text{Àrea}=\dfrac{12\cdot3{,}56}{2}\approx21{,}33\ \text{m}^2.$
+
+### Exercici 74
+
+Un jugador de futbol és a $20$ m d'un pal de la porteria i a $24$ m de l'altre. La porteria fa $7{,}32$ m d'amplada. Fes-ne un dibuix i respon:
+
+- **a)** Sota quin angle veu el jugador la porteria (angle de tir)?
+- **b)** A quina distància és de la línia de gol?
+- **c)** És situat davant de la porteria o desplaçat cap a un costat? Quant?
+
+??? note "Mostra la solució"
+
+    Anomenem $P$ el jugador, $A$ el pal més proper ($\overline{PA}=20$ m) i $B$ el més llunyà ($\overline{PB}=24$ m).
+
+    **a)** Coneixem els tres costats del triangle $PAB$. Pel teorema del cosinus:
+
+    $$
+    \begin{gathered}
+    \cos\widehat{P}=\frac{20^2+24^2-7{,}32^2}{2\cdot20\cdot24}\approx\frac{922{,}42}{960}\approx0{,}9609\\[5pt]
+    \Longrightarrow\ \widehat{P}\approx16{,}09^\circ.
+    \end{gathered}
+    $$
+
+    **b)** Per trobar la distància a la línia de gol necessitem un altre angle. Calculem el del pal $A$:
+
+    $$
+    \begin{gathered}
+    \cos\widehat{A}=\frac{20^2+7{,}32^2-24^2}{2\cdot20\cdot7{,}32}\approx\frac{-122{,}42}{292{,}8}\approx-0{,}4181\\[5pt]
+    \Longrightarrow\ \widehat{A}\approx114{,}71^\circ.
+    \end{gathered}
+    $$
+
+    Com que l'angle és obtús, la perpendicular des de $P$ a la línia de gol cau **fora** de la porteria, més enllà del pal $A$:
+
+    <div class="trig-fig" data-fig="porteria" markdown="1"></div>
+
+    En el triangle rectangle $PHA$, l'angle en $A$ és $180^\circ-114{,}71^\circ=65{,}29^\circ$ i la hipotenusa és $\overline{PA}=20$ m:
+
+    $$d=20\sin65{,}29^\circ\approx18{,}17\ \text{m}.$$
+
+    **c)** El jugador està desplaçat cap a un costat. La distància $x=\overline{AH}$ ens diu quant queda per fora del pal:
+
+    $$x=20\cos65{,}29^\circ\approx8{,}36\ \text{m}.$$
+
+    És a $18{,}17$ m de la línia de gol i $8{,}36$ m per fora del pal: per això veu la porteria sota un angle tan petit.
+
+### Exercici 75
+
+Un pal vertical està clavat a la vora d'una carretera que fa pujada amb una inclinació de $12^\circ$. Quan el sol té una elevació de $50^\circ$, l'ombra del pal cau pendent avall i fa $6$ m.
+
+<div class="trig-fig" data-fig="pal-pendent" markdown="1"></div>
+
+- **a)** Quina altura $h$ té el pal?
+- **b)** Quina distància hi ha del capdamunt del pal a l'extrem de l'ombra?
+
+??? note "Mostra la solució"
+
+    El triangle $SBT$ no és rectangle. Primer n'hem de trobar els angles a partir del dibuix:
+
+    <div class="trig-fig" data-fig="pal-pendent" data-sol="1" markdown="1"></div>
+
+    * En $S$: el raig forma $50^\circ$ amb l'horitzontal i la carretera, $12^\circ$. Entre tots dos hi ha $50^\circ-12^\circ=38^\circ$.
+    * En $B$: el pal és perpendicular a l'horitzontal, i la carretera baixa $12^\circ$ per sota de l'horitzontal. L'angle és $90^\circ+12^\circ=102^\circ$.
+    * En $T$: $180^\circ-38^\circ-102^\circ=40^\circ$.
+
+    **a)** L'altura $h$ és oposada a l'angle de $38^\circ$, i el costat de $6$ m és oposat a l'angle de $40^\circ$. Pel teorema del sinus:
+
+    $$
+    \begin{gathered}
+    \frac{h}{\sin38^\circ}=\frac{6}{\sin40^\circ}\\[5pt]
+    \Longrightarrow\ h=\frac{6\sin38^\circ}{\sin40^\circ}\approx5{,}75\ \text{m}.
+    \end{gathered}
+    $$
+
+    **b)** La distància $\overline{ST}$ és oposada a l'angle de $102^\circ$:
+
+    $$\overline{ST}=\frac{6\sin102^\circ}{\sin40^\circ}\approx9{,}13\ \text{m}.$$

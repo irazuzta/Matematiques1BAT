@@ -11,8 +11,12 @@
  *
  *     zensical build
  *     node llibre/figures.js trigonometria
+ *     node llibre/figures.js trigonometria practicar
  *
  * Genera llibre/fig/<tema>/<apartat>-<n>.pdf i llibre/fig/<tema>/figures.json.
+ * Amb «practicar», fa el mateix amb les pàgines d'exercicis (només les figures
+ * dels enunciats, no les de les solucions plegades) i les desa a
+ * llibre/fig/<tema>-practicar/, per al llistat en PDF (exercicis/llistat.py).
  * Necessita Playwright (npm install playwright) i la font TeX Gyre Pagella.
  */
 "use strict";
@@ -52,7 +56,11 @@ function servidor() {
   });
 }
 
-function apartats(tema) {
+function apartats(tema, practicar) {
+  if (practicar) {
+    return fs.readdirSync(path.join(DOCS, tema, "practicar")).filter((f) => /^\d\d_.*\.md$/.test(f)).sort()
+      .map((f) => tema + "/practicar/" + f);
+  }
   const md = fs.readFileSync(path.join(DOCS, tema, "llibre.md"), "utf8");
   return [...md.matchAll(/^--8<-- "([^"]+)"/gm)].map((m) => m[1]).filter((r) => !r.endsWith("index.md"));
 }
@@ -60,10 +68,13 @@ function apartats(tema) {
 async function main() {
   const tema = process.argv[2];
   if (!tema) {
-    console.error("Ús: node llibre/figures.js <tema>");
+    console.error("Ús: node llibre/figures.js <tema> [practicar]");
     process.exit(1);
   }
-  const out = path.join(ARREL, "llibre", "fig", tema);
+  const practicar = process.argv[3] === "practicar";
+  const out = path.join(ARREL, "llibre", "fig", tema + (practicar ? "-practicar" : ""));
+  // a les pàgines d'exercicis, les figures de dins de les solucions (details) no hi van
+  const fora = practicar ? ".no-print, details" : ".no-print";
   fs.mkdirSync(out, { recursive: true });
   for (const f of fs.readdirSync(out)) if (f.endsWith(".pdf")) fs.unlinkSync(path.join(out, f));
 
@@ -77,18 +88,18 @@ async function main() {
   const manifest = {};
   let total = 0;
 
-  for (const rel of apartats(tema)) {
+  for (const rel of apartats(tema, practicar)) {
     const stem = path.basename(rel, ".md");
     const url = base + rel.replace(/\.md$/, "/") + "?print=1";
     await page.goto(url, { waitUntil: "load" });
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(500);
-    const n = await page.$$eval(SELECTOR, (els) => els.filter((e) => !e.closest(".no-print")).length);
+    const n = await page.$$eval(SELECTOR, (els, fora) => els.filter((e) => !e.closest(fora)).length, fora);
     manifest[stem] = [];
     for (let i = 0; i < n; i++) {
       // Copiem la figura i-èsima (ja dibuixada) a una pàgina neta i la desem en PDF
-      const info = await page.evaluate(({ sel, i, interactius }) => {
-        const el = [...document.querySelectorAll(sel)].filter((e) => !e.closest(".no-print"))[i];
+      const info = await page.evaluate(({ sel, i, interactius, fora }) => {
+        const el = [...document.querySelectorAll(sel)].filter((e) => !e.closest(fora))[i];
         const cls = interactius.concat(["trig-fig", "trig-graph", "sys-demo"]).find((c) => el.classList.contains(c));
         // capçalera anterior (per a l'enllaç del codi QR)
         let anchor = "";
@@ -110,7 +121,7 @@ async function main() {
         const links = [...document.querySelectorAll('link[rel="stylesheet"]')].map((l) => '<link rel="stylesheet" href="' + l.href + '">').join("");
         return { cls, mode: el.getAttribute("data-mode") || "", anchor, w: Math.ceil(w), html: el.outerHTML,
           htmlAttrs: attrs(document.documentElement), bodyAttrs: attrs(document.body), links };
-      }, { sel: SELECTOR, i, interactius: INTERACTIUS });
+      }, { sel: SELECTOR, i, interactius: INTERACTIUS, fora });
       const doc = "<!doctype html><html " + info.htmlAttrs + "><head><meta charset=\"utf-8\">" + info.links +
         "<style>@page{margin:0 !important}html,body{margin:0;padding:0;background:#fff !important}" +
         "#snap{width:" + info.w + "px;padding:3px 2px;margin:0}" +
