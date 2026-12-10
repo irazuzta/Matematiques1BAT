@@ -4,9 +4,9 @@
 
 Amb la definició de l'apartat anterior només podem parlar del sinus d'angles **aguts**, perquè són els únics que caben en un triangle rectangle. Però de seguida ens quedem curts:
 
-* Un triangle pot tenir un angle **obtús**. Si volem resoldre triangles qualssevol, necessitem saber què és $\sin120^\circ$.
+* Un triangle pot tenir un angle **obtús**, i ens agradaria poder-hi aplicar també les raons trigonomètriques. Però un angle de $120^\circ$ no cap en cap triangle rectangle: té sentit parlar de $\sin120^\circ$?
 * Els angles també mesuren **girs**: una roda, una sínia o l'agulla d'un rellotge giren $200^\circ$, $360^\circ$ o tres voltes senceres.
-* I, sobretot, voldrem resoldre **equacions** com $\sin x=\frac12$. Sabem que $x=30^\circ$ n'és una solució, però n'hi ha més? Veurem que sí, i que **n'hi ha infinites**. Tot el que farem en aquest apartat serveix per poder-les trobar **totes**.
+* I, sobretot, voldrem resoldre **equacions** com $\sin x=\frac12$. Entre els angles aguts, l'única solució és $x=30^\circ$. Però si el sinus té sentit per a qualsevol angle, la pregunta canvia: **hi ha altres angles amb el mateix sinus?**
 
 La manera d'ampliar la definició ja la tenim a punt: és la **interpretació geomètrica** amb hipotenusa $1$.
 

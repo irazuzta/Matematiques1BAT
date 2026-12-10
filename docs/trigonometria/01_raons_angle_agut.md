@@ -2,7 +2,7 @@
 
 La paraula **trigonometria** ve del grec i vol dir «mesura de triangles». El seu objectiu és relacionar els **angles** d'un triangle amb les **longituds** dels seus costats, de manera que, coneixent-ne alguns elements, puguem calcular-ne els altres. Aquest primer apartat és un repàs del que ja coneixes de l'ESO: el posem per escrit perquè tot el que vindrà després s'hi recolza.
 
-## La idea de partida: triangles semblants
+## La idea clau: triangles semblants
 
 Fa més de 2500 anys, segons explica la tradició, **Tales de Milet** va mesurar l'altura de la piràmide de Kheops comparant-ne l'ombra amb la d'un pal clavat a terra. La clau és que, en un mateix moment, els raigs del Sol arriben a terra amb el mateix angle, i per tant el triangle que formen el pal i la seva ombra i el que formen la piràmide i la seva ombra són **semblants**: tenen la mateixa forma i només en canvia la mida.
 
