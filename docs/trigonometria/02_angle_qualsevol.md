@@ -264,13 +264,13 @@ $$
 
 <div class="no-print" markdown="1">
 
-Ara podem respondre la pregunta del començament. Si coneixem el valor d'una raó, **quins angles la tenen?** La figura següent ho mostra: tria un valor $k$ i observa quins punts de la circumferència tenen ordenada $k$.
+Si coneixem el valor d'una raó, **quins angles la tenen?** Per exemple, entre els angles aguts l'única solució de $\sin x=\frac12$ és $x=30^\circ$. Ara que el sinus té sentit per a qualsevol angle, ens podem preguntar si n'hi ha d'altres a la primera volta. La figura següent ho mostra: tria un valor $k$ i observa quins punts de la circumferència tenen ordenada $k$.
 
 </div>
 
 <div class="only-print" markdown="1">
 
-Ara podem respondre la pregunta del començament. Si coneixem el valor d'una raó, **quins angles la tenen?** A la figura, la recta horitzontal $y=\frac12$ talla la circumferència en els dos punts que tenen ordenada $\frac12$.
+Si coneixem el valor d'una raó, **quins angles la tenen?** Per exemple, entre els angles aguts l'única solució de $\sin x=\frac12$ és $x=30^\circ$. Ara que el sinus té sentit per a qualsevol angle, ens podem preguntar si n'hi ha d'altres a la primera volta. A la figura, la recta horitzontal $y=\frac12$ talla la circumferència en dos punts: tots dos tenen ordenada $\frac12$.
 
 </div>
 
